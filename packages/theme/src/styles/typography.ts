@@ -98,7 +98,7 @@ export const typography = {
 
 export const baseTypographyColor: StyleAttribute = {
   attribute: StyleProperty.makeCssVar('typography', 'base-color'),
-  value: withTypographyColorScheme('base', tokens.colors.text.static_icons__default.rgba) as string,
+  value: 'var(--eds-color-text-neutral-strong)',
 };
 
 export const typographyVariables = [

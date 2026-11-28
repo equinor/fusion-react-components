@@ -1,16 +1,20 @@
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
+import { resolve } from 'node:path';
 import { type Browser, chromium } from 'playwright';
 import { afterAll, beforeAll, describe, expect, test, vi } from 'vitest';
 import { tokens } from '@equinor/eds-tokens';
 import { classicColourSchemeStyles } from '../../packages/styles/src/classic-colours';
+import { colourSchemeAliasDeclarations } from '../../packages/styles/src/color-scheme-aliases';
 import { applyColorScheme, resolveColorScheme, type StorybookColorScheme } from './color-scheme';
 
 const require = createRequire(import.meta.url);
 const previewHead = readFileSync(new URL('./preview-head.html', import.meta.url), 'utf8');
 // Same styles as the preview: the EDS tokens and the classic colour mapping (both injected by
 // ThemeProvider).
-const stylesheets = `${readFileSync(require.resolve('@equinor/eds-tokens/css/variables'), 'utf8')}
+const edsCss = readFileSync(require.resolve('@equinor/eds-tokens/css/variables'), 'utf8');
+const stylesheets = `${edsCss}
+[data-color-scheme] { ${colourSchemeAliasDeclarations(edsCss).join(';')}; }
 ${classicColourSchemeStyles()}`;
 // Classic EDS 2.x components read these `var(--eds_*, <light value>)` token values.
 const classicSurface = tokens.colors.ui.background__default.rgba;
@@ -100,6 +104,7 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
           '<div id="classic" style="background-color: var(--eds-color-bg-neutral-canvas)"></div>' +
           `<div id="mapped" style="background-color: ${classicSurface}"></div>` +
           `<div id="scrim" style="background-color: ${classicScrim}"></div>` +
+          `<div data-color-scheme="light" id="light-scrim" style="background-color: ${classicScrim}"></div>` +
           `<div data-color-scheme="light"><div id="nested" style="background-color: ${classicSurface}"></div></div>` +
           '<div id="surface" style="background-color: var(--eds-color-bg-neutral-surface)"></div>' +
           '</fwc-theme></body></html>',
@@ -111,6 +116,7 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
         classic: await background('#classic'),
         mapped: await background('#mapped'),
         scrim: await background('#scrim'),
+        lightScrim: await background('#light-scrim'),
         nested: await background('#nested'),
         surface: await background('#surface'),
       };
@@ -132,12 +138,72 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
     expect(light.mapped).toBe(light.surface);
     expect(dark.mapped).toBe(dark.surface);
     expect(dark.nested).toBe(light.mapped);
-    expect(light.scrim).toBe('rgba(0, 0, 0, 0.4)');
+    expect(light.scrim).toBe(light.lightScrim);
+    expect(dark.lightScrim).toBe(light.lightScrim);
     expect(dark.scrim).toMatch(/\/ 0\.6\)$/);
     expect(light.body).toBe(light.surface);
     expect(dark.body).toBe(dark.surface);
     expect(light.body).not.toBe(dark.body);
     expect(await render(scheme, prefers)).toEqual(result === 'light' ? light : dark);
+  });
+
+  test('keeps canvas, panel and raised surfaces through real nested fwc-theme hosts', async () => {
+    const styleRequire = createRequire(new URL('../../packages/styles/package.json', import.meta.url));
+    const themeBundle = resolve(styleRequire.resolve('@equinor/fusion-wc-theme'), '../../dist/index.js');
+    const page = await browser.newPage({ colorScheme: 'dark' });
+    try {
+      await page.route('**/*', (route) => route.abort());
+      await page.setContent(
+        `<style>${stylesheets}</style>
+        <fwc-theme id="system">
+          <fwc-theme id="light" color-scheme="light">
+            <fwc-theme id="dark" color-scheme="dark">
+              <fwc-theme id="inherited"></fwc-theme>
+            </fwc-theme>
+          </fwc-theme>
+        </fwc-theme>`,
+      );
+      await page.addScriptTag({ path: themeBundle, type: 'module' });
+      await page.evaluate(() => customElements.whenDefined('fwc-theme').then(() => undefined));
+      await expect.poll(() => page.getAttribute('#dark', 'data-color-scheme')).toBe('dark');
+      await expect.poll(() => page.getAttribute('#light', 'data-color-scheme')).toBe('light');
+      const readSurfaces = () =>
+        page.evaluate(() => {
+          const surfaces = (root: Element) => {
+            const swatch = document.createElement('div');
+            root.append(swatch);
+            const colours = ['bg-neutral-canvas', 'bg-neutral-surface', 'bg-floating'].map(
+              (role) => {
+                swatch.style.backgroundColor = `var(--eds-color-${role})`;
+                return getComputedStyle(swatch).backgroundColor;
+              },
+            );
+            swatch.remove();
+            return colours;
+          };
+          return {
+            root: surfaces(document.documentElement),
+            system: surfaces(document.querySelector('#system')!),
+            light: surfaces(document.querySelector('#light')!),
+            dark: surfaces(document.querySelector('#dark')!),
+            inherited: surfaces(document.querySelector('#inherited')!),
+          };
+        });
+      const dark = await readSurfaces();
+      expect(new Set(dark.system).size).toBe(3);
+      expect(dark.system).toEqual(dark.root);
+      expect(dark.inherited).toEqual(dark.dark);
+      expect(dark.dark).toEqual(dark.root);
+      expect(dark.light).not.toEqual(dark.dark);
+      await page.emulateMedia({ colorScheme: 'light' });
+      const light = await readSurfaces();
+      expect(light.system).toEqual(dark.light);
+      expect(light.light).toEqual(dark.light);
+      expect(light.dark).toEqual(dark.dark);
+      expect(light.inherited).toEqual(dark.dark);
+    } finally {
+      await page.close();
+    }
   });
 });
 
@@ -166,6 +232,11 @@ describe('classic white text stays readable on its background', () => {
           `<div id="snackbar" role="alert" popover="manual" style="${overlay}">Snackbar</div>` +
           `<button id="button" style="${button}">Button</button>` +
           `<div data-color-scheme="light"><div id="nested" role="tooltip" style="${overlay}">Tooltip</div></div>` +
+          '<div id="canvas" style="background-color: var(--eds-color-bg-neutral-canvas)"></div>' +
+          '<div id="panel" style="background-color: var(--eds-color-bg-neutral-surface)"></div>' +
+          '<div id="raised" style="background-color: var(--eds-color-bg-floating)"></div>' +
+          '<div id="link" style="color: var(--eds-color-text-link)"></div>' +
+          '<div id="focus" style="color: var(--eds-color-border-focus)"></div>' +
           '</body></html>',
       );
       return await page.evaluate(() => {
@@ -186,13 +257,20 @@ describe('classic white text stays readable on its background', () => {
           return 0.2126 * r + 0.7152 * g + 0.0722 * b;
         };
         const page = getComputedStyle(document.body).backgroundColor;
+        const ratio = (a: number, b: number) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+        const link = luminance(getComputedStyle(document.getElementById('link')!).color);
+        const focus = luminance(getComputedStyle(document.getElementById('focus')!).color);
         return Object.fromEntries(
-          ['tooltip', 'snackbar', 'button', 'nested'].map((id) => {
+          ['tooltip', 'snackbar', 'button', 'nested', 'canvas', 'panel', 'raised'].map((id) => {
             const style = getComputedStyle(document.getElementById(id) as HTMLElement);
             const background = luminance(page, style.backgroundColor);
             const text = luminance(page, style.backgroundColor, style.color);
-            const [high, low] = text > background ? [text, background] : [background, text];
-            return [id, { contrast: (high + 0.05) / (low + 0.05), lightText: text > background }];
+            return [id, {
+              contrast: ratio(text, background),
+              lightText: text > background,
+              linkContrast: ratio(link, background),
+              focusContrast: ratio(focus, background),
+            }];
           }),
         );
       });
@@ -208,5 +286,11 @@ describe('classic white text stays readable on its background', () => {
     expect(result.tooltip.lightText).toBe(true);
     expect(result.snackbar.lightText).toBe(true);
     expect(result.nested.lightText).toBe(true);
+    if (scheme === 'dark') {
+      for (const role of ['canvas', 'panel', 'raised']) {
+        expect(result[role].linkContrast).toBeGreaterThanOrEqual(4.5);
+        expect(result[role].focusContrast).toBeGreaterThanOrEqual(3);
+      }
+    }
   });
 });

@@ -332,6 +332,14 @@ Use EDS CSS custom properties such as `var(--eds-color-text-neutral-strong)` for
 styles, not the JavaScript `tokens` object from `@equinor/eds-tokens`, whose values are
 static light-mode colours.
 
+The shared dark palette uses `--eds-color-bg-neutral-canvas` for page backgrounds,
+`--eds-color-bg-neutral-surface` for panels and headers, and `--eds-color-bg-floating`
+for raised cards. Use `--eds-color-text-neutral-strong` for primary text. The dark
+`--eds-color-text-link` and `--eds-color-border-focus` roles also stay readable against
+the raised surface. These roles
+follow the theme across nested React and Web Component providers. Explicit light scopes
+keep the stock EDS palette.
+
 #### Classic EDS components in dark mode
 
 The root `ThemeProvider` (through `EdsTokens`) maps the legacy `--eds_*` properties that stable
@@ -345,16 +353,15 @@ colours, and a nested `[data-color-scheme="light"]` resets the mapping.
 Hosts that render their own global styles can use the same mapping:
 
 - `classicColourVariables`: legacy property name → EDS colour variable name.
-- `classicScrimColour`: a translucent scrim (`color-mix` of the opaque `--eds-color-bg-backdrop`
-  with `transparent`).
+- `classicScrimColour`: the EDS backdrop colour at 60% opacity.
 - `classicOverlayColour`: a dark, near-opaque `Tooltip` and `Snackbar` background
   (`--eds-color-bg-neutral-canvas` at 90%).
 - `classicOverlayColours`: the scrim and overlay legacy properties with the values above.
 - `classicOverlayTextStyles`: rules that give `Tooltip` and `Snackbar` light text in dark mode.
   The shared white-text property is dark in dark mode because contained buttons use it on light
   fills. Render these rules globally, not under a dark selector; light mode is unaffected.
-- `classicColourDeclarations()`: CSS declarations for all of the above. Put them under your dark
-  selector only.
+- `classicColourDeclarations()`: the shared dark surface roles and legacy mappings. Put
+  these declarations after the EDS variables under your dark selector only.
 - `classicColourSchemeStyles()`: the complete dark-scoped rules that `EdsTokens` renders.
 
 ```ts

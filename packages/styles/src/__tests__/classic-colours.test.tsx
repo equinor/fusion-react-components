@@ -52,19 +52,21 @@ describe('classic EDS colour mapping', () => {
 
   it('declares EDS variables only, without literal colours or fallbacks', () => {
     for (const line of classicColourDeclarations().split('\n')) {
-      expect(line).toMatch(
-        /^--eds_[a-z0-9_]+: (var\(--eds-color-[a-z0-9-]+\)|color-mix\(in srgb, var\(--eds-color-[a-z0-9-]+\) \d+%, transparent\));$/,
+      const [property, value] = line.split(': ');
+      expect(property).toMatch(/^--eds[_-][a-z0-9_-]+$/);
+      expect(value).toMatch(
+        /^(var\(--eds-color-[a-z0-9-]+\)|color-mix\(in srgb, var\(--eds-color-[a-z0-9-]+\) \d+%, var\(--eds-color-[a-z0-9-]+\)\)|color\(from var\(--eds-color-[a-z0-9-]+\) srgb r g b \/ 0\.\d+\));$/,
       );
+      for (const [, token] of value.matchAll(/var\((--eds-color-[a-z0-9-]+)\)/g)) {
+        expect(edsCss).toContain(`${token}:`);
+      }
     }
   });
 
   it('keeps the classic scrim translucent and the overlay dark', () => {
-    // --eds-color-bg-backdrop is opaque, so it must be mixed with transparency.
-    expect(classicScrimColour).toBe(
-      'color-mix(in srgb, var(--eds-color-bg-backdrop) 60%, transparent)',
-    );
+    expect(classicScrimColour).toBe('color(from var(--eds-color-bg-backdrop) srgb r g b / 0.6)');
     expect(classicOverlayColour).toBe(
-      'color-mix(in srgb, var(--eds-color-bg-neutral-canvas) 90%, transparent)',
+      'color(from var(--eds-color-bg-neutral-canvas) srgb r g b / 0.9)',
     );
     expect(classicOverlayColours).toEqual({
       '--eds_ui_background__scrim': classicScrimColour,

@@ -114,15 +114,14 @@ export const classicColourVariables: Readonly<Record<string, string>> = {
  * Translucent scrim colour derived from `--eds-color-bg-backdrop`, which is opaque. The classic
  * scrim is translucent, so the page behind it stays visible.
  */
-export const classicScrimColour =
-  'color-mix(in srgb, var(--eds-color-bg-backdrop) 60%, transparent)';
+export const classicScrimColour = 'color(from var(--eds-color-bg-backdrop) srgb r g b / 0.6)';
 
 /**
  * Dark, near-opaque background for classic `Tooltip` and `Snackbar`, derived from the darkest
- * neutral surface. The classic overlay is a translucent dark grey with white text.
+ * canvas. The classic overlay is translucent and uses light text.
  */
 export const classicOverlayColour =
-  'color-mix(in srgb, var(--eds-color-bg-neutral-canvas) 90%, transparent)';
+  'color(from var(--eds-color-bg-neutral-canvas) srgb r g b / 0.9)';
 
 /** Legacy scrim and overlay properties, declared as CSS values rather than variable names. */
 export const classicOverlayColours: Readonly<Record<string, string>> = {
@@ -145,13 +144,24 @@ export const classicOverlayTextStyles = `
 }
 `;
 
+// fwc-theme resolves the canvas and surface aliases from the neutral primitives again at its host.
+const darkSurfaceDeclarations = `
+--eds-color-neutral-1: color-mix(in srgb, var(--eds-color-info-8) 19%, var(--eds-color-info-15));
+--eds-color-neutral-2: color-mix(in srgb, var(--eds-color-info-3) 35%, var(--eds-color-info-2));
+--eds-color-bg-neutral-canvas: var(--eds-color-neutral-1);
+--eds-color-bg-neutral-surface: var(--eds-color-neutral-2);
+--eds-color-bg-floating: color-mix(in srgb, var(--eds-color-info-10) 10%, var(--eds-color-info-14));
+--eds-color-text-link: var(--eds-color-info-9);
+--eds-color-border-focus: var(--eds-color-info-8);`.trim();
+
 /**
- * Returns CSS declarations that point every legacy property in {@link classicColourVariables}
- * at its EDS variable and set {@link classicOverlayColours}. Place them under the host's dark
- * colour-scheme selector only, so light mode keeps the classic values.
+ * Returns the Fusion dark surface roles and classic EDS mappings, including
+ * {@link classicColourVariables} and {@link classicOverlayColours}. Place these declarations
+ * after the EDS variables under the host's dark colour-scheme selector only.
  */
 export const classicColourDeclarations = (): string =>
   [
+    darkSurfaceDeclarations,
     ...Object.entries(classicColourVariables).map(
       ([legacy, variable]) => `${legacy}: var(${variable});`,
     ),
@@ -162,8 +172,9 @@ export const classicColourDeclarations = (): string =>
  * Applies {@link classicColourDeclarations} wherever `@equinor/eds-tokens` 2.3.2 selects dark:
  * `[data-color-scheme="dark"]`, and a root without `data-color-scheme="light"` when the system
  * prefers dark. A nested `[data-color-scheme="light"]` resets the legacy properties to `initial`,
- * so classic components there use their light fallbacks instead of inherited dark values. It also
- * includes {@link classicOverlayTextStyles}.
+ * so classic components there use their light fallbacks instead of inherited dark values. The EDS
+ * stylesheet supplies the stock surface roles at light boundaries. This also includes
+ * {@link classicOverlayTextStyles}.
  */
 export const classicColourSchemeStyles = (): string => {
   const declarations = classicColourDeclarations();

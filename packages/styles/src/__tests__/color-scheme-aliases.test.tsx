@@ -18,11 +18,11 @@ describe('colourSchemeAliasDeclarations', () => {
   it('ignores declarations outside the light root blocks', () => {
     const source = [
       ':root, [data-color-scheme="light"] {',
-      '  --eds-color-bg-floating: #fff;',
+      '  --eds-color-bg-floating: initial;',
       '  --eds-color-bg-neutral-surface: var(--eds-color-neutral-2);',
       '}',
       '[data-color-scheme="dark"] {',
-      '  --eds-color-neutral-2: #202223;',
+      '  --eds-color-bg-neutral-canvas: var(--eds-color-neutral-1);',
       '}',
       '[data-color-appearance="accent"] {',
       '  --eds-color-bg-fill-muted-default: var(--eds-color-accent-3);',
