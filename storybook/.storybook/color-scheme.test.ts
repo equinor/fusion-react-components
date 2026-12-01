@@ -1,7 +1,11 @@
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { resolve } from 'node:path';
+import { Snackbar } from '@equinor/eds-core-react';
 import { type Browser, chromium } from 'playwright';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { ServerStyleSheet } from 'styled-components';
 import { afterAll, beforeAll, describe, expect, test, vi } from 'vitest';
 import { tokens } from '@equinor/eds-tokens';
 import { classicColourSchemeStyles } from '../../packages/styles/src/classic-colours';
@@ -216,20 +220,24 @@ describe('classic white text stays readable on its background', () => {
     await browser?.close();
   });
 
-  // Same colour declarations as the classic Tooltip, Snackbar and contained Button.
+  // Same colour declarations as the classic Tooltip and contained Button.
   const overlay = `background-color: ${classicOverlay}; color: ${classicWhite}`;
   const button = `background-color: ${classicPrimary}; color: ${classicWhite}`;
 
   /** Returns the WCAG contrast of each element's text against its background over the page. */
   const contrasts = async (scheme: 'light' | 'dark') => {
+    const sheet = new ServerStyleSheet();
     const page = await browser.newPage();
     try {
+      const snackbar = renderToStaticMarkup(
+        sheet.collectStyles(createElement(Snackbar, { open: true }, 'Snackbar')),
+      );
       await page.route('**/*', (route) => route.abort());
       await page.setContent(
         `<!doctype html><html lang="en" data-color-scheme="${scheme}">` +
-          `<head><style>${stylesheets}</style>${previewHead}</head><body>` +
+          `<head><style>${stylesheets}</style>${sheet.getStyleTags()}${previewHead}</head><body>` +
           `<div id="tooltip" role="tooltip" style="${overlay}">Tooltip</div>` +
-          `<div id="snackbar" role="alert" popover="manual" style="${overlay}">Snackbar</div>` +
+          snackbar +
           `<button id="button" style="${button}">Button</button>` +
           `<div data-color-scheme="light"><div id="nested" role="tooltip" style="${overlay}">Tooltip</div></div>` +
           '<div id="canvas" style="background-color: var(--eds-color-bg-neutral-canvas)"></div>' +
@@ -239,6 +247,7 @@ describe('classic white text stays readable on its background', () => {
           '<div id="focus" style="color: var(--eds-color-border-focus)"></div>' +
           '</body></html>',
       );
+      await page.locator('[popover]').evaluate((popover: HTMLElement) => popover.showPopover());
       return await page.evaluate(() => {
         const context = document.createElement('canvas').getContext('2d', {
           willReadFrequently: true,
@@ -260,9 +269,12 @@ describe('classic white text stays readable on its background', () => {
         const ratio = (a: number, b: number) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
         const link = luminance(getComputedStyle(document.getElementById('link')!).color);
         const focus = luminance(getComputedStyle(document.getElementById('focus')!).color);
+        const snackbarAlert = document.querySelector<HTMLElement>('[role="alert"]');
+        if (!snackbarAlert) throw new Error('EDS Snackbar did not render an alert');
         return Object.fromEntries(
           ['tooltip', 'snackbar', 'button', 'nested', 'canvas', 'panel', 'raised'].map((id) => {
-            const style = getComputedStyle(document.getElementById(id) as HTMLElement);
+            const element = id === 'snackbar' ? snackbarAlert : document.getElementById(id)!;
+            const style = getComputedStyle(element);
             const background = luminance(page, style.backgroundColor);
             const text = luminance(page, style.backgroundColor, style.color);
             return [id, {
@@ -275,6 +287,7 @@ describe('classic white text stays readable on its background', () => {
         );
       });
     } finally {
+      sheet.seal();
       await page.close();
     }
   };

@@ -78,7 +78,7 @@ describe('classic EDS colour mapping', () => {
   it('gives overlay components light text from a dark-only property', () => {
     const css = classicOverlayTextStyles.replace(/\s/g, '');
     expect(css).toBe(
-      '[role="tooltip"],[role="alert"][popover]{--eds_text__static_icons__primary_white:var(--eds_text__static_icons__default);}',
+      '[role="tooltip"],[role="alert"][popover],[popover]>[role="alert"]{--eds_text__static_icons__primary_white:var(--eds_text__static_icons__default);}',
     );
     // The referenced property is mapped in dark mode only, so light mode keeps the classic white.
     expect(classicColourVariables['--eds_text__static_icons__default']).toBe(

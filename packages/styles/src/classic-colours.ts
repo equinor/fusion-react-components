@@ -134,12 +134,12 @@ export const classicOverlayColours: Readonly<Record<string, string>> = {
  *
  * `--eds_text__static_icons__primary_white` maps to the on-emphasis text colour, which is dark in
  * dark mode because contained buttons and `SideBar` use it on light emphasis fills. Inside the
- * overlay components it points at the mapped `--eds_text__static_icons__default` instead. That
- * property is only defined in dark mode, so in light mode the reference is invalid and the
- * components keep their classic white fallback.
+ * overlay components, including the alert inside the Snackbar's popover, it points at
+ * `--eds_text__static_icons__default` instead. That property is only defined in dark mode,
+ * so in light mode the reference is invalid and components keep their classic white fallback.
  */
 export const classicOverlayTextStyles = `
-[role="tooltip"], [role="alert"][popover] {
+[role="tooltip"], [role="alert"][popover], [popover] > [role="alert"] {
   --eds_text__static_icons__primary_white: var(--eds_text__static_icons__default);
 }
 `;
