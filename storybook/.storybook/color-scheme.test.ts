@@ -97,15 +97,18 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
   });
 
   /** Renders the preview body and a nested subtree the way the decorator and ThemeProvider do. */
-  const render = async (scheme: StorybookColorScheme, prefers: 'light' | 'dark') => {
+  const render = async (scheme: StorybookColorScheme | undefined, prefers: 'light' | 'dark') => {
     const page = await browser.newPage({ colorScheme: prefers });
     try {
       await page.route('**/*', (route) => route.abort());
+      const schemeAttribute = scheme
+        ? ` data-color-scheme="${resolveColorScheme(scheme, prefers === 'dark')}"`
+        : '';
       await page.setContent(
-        `<!doctype html><html lang="en" data-color-scheme="${resolveColorScheme(scheme, prefers === 'dark')}">` +
+        `<!doctype html><html lang="en"${schemeAttribute}>` +
           `<head><style>${stylesheets}</style>${previewHead}</head>` +
           '<body><fwc-theme>' +
-          '<div id="classic" style="background-color: var(--eds-color-bg-neutral-canvas)"></div>' +
+          '<div id="canvas" style="background-color: var(--eds-color-bg-neutral-canvas)"></div>' +
           `<div id="mapped" style="background-color: ${classicSurface}"></div>` +
           `<div id="scrim" style="background-color: ${classicScrim}"></div>` +
           `<div data-color-scheme="light" id="light-scrim" style="background-color: ${classicScrim}"></div>` +
@@ -117,7 +120,8 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
         page.$eval(selector, (el) => getComputedStyle(el).backgroundColor);
       return {
         body: await background('body'),
-        classic: await background('#classic'),
+        canvas: await background('#canvas'),
+        nativeScheme: await page.$eval('body', (el) => getComputedStyle(el).colorScheme),
         mapped: await background('#mapped'),
         scrim: await background('#scrim'),
         lightScrim: await background('#light-scrim'),
@@ -137,7 +141,7 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
   ] as const)('%s with prefers-color-scheme: %s renders %s', async (scheme, prefers, result) => {
     const light = await render('light', 'light');
     const dark = await render('dark', 'dark');
-    expect(light.classic).not.toBe(dark.classic);
+    expect(light.canvas).not.toBe(dark.canvas);
     // Classic components keep their light values in light mode and follow the mapping in dark.
     expect(light.mapped).toBe(light.surface);
     expect(dark.mapped).toBe(dark.surface);
@@ -145,10 +149,17 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
     expect(light.scrim).toBe(light.lightScrim);
     expect(dark.lightScrim).toBe(light.lightScrim);
     expect(dark.scrim).toMatch(/\/ 0\.6\)$/);
-    expect(light.body).toBe(light.surface);
-    expect(dark.body).toBe(dark.surface);
+    expect(light.body).toBe(light.canvas);
+    expect(dark.body).toBe(dark.canvas);
+    expect(dark.body).not.toBe(dark.surface);
     expect(light.body).not.toBe(dark.body);
     expect(await render(scheme, prefers)).toEqual(result === 'light' ? light : dark);
+  });
+
+  test.each(['light', 'dark'] as const)('uses the %s native scheme without an explicit setting', async (scheme) => {
+    const system = await render(undefined, scheme);
+    expect(system.nativeScheme).toBe(scheme);
+    expect(system).toEqual(await render(scheme, scheme));
   });
 
   test('keeps canvas, panel and raised surfaces through real nested fwc-theme hosts', async () => {

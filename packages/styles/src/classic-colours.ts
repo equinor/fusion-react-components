@@ -137,6 +137,8 @@ export const classicOverlayColours: Readonly<Record<string, string>> = {
  * overlay components, including the alert inside the Snackbar's popover, it points at
  * `--eds_text__static_icons__default` instead. That property is only defined in dark mode,
  * so in light mode the reference is invalid and components keep their classic white fallback.
+ * The popover selector matches the classic Snackbar's markup, but also matches custom alerts with
+ * the same structure; contained buttons inside those alerts inherit the overlay text override.
  */
 export const classicOverlayTextStyles = `
 [role="tooltip"], [role="alert"][popover], [popover] > [role="alert"] {
@@ -187,6 +189,7 @@ ${declarations}
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-color-scheme="light"]) {
+color-scheme: dark;
 ${declarations}
   }
 }

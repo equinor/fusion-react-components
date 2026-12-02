@@ -7,6 +7,11 @@ import { colourSchemeAliasDeclarations } from '../color-scheme-aliases';
 import { ThemeProvider } from '../ThemeProvider';
 
 describe('colourSchemeAliasDeclarations', () => {
+  it('accepts test runners that stub the raw CSS import', () => {
+    expect(colourSchemeAliasDeclarations({})).toEqual([]);
+    expect(colourSchemeAliasDeclarations(undefined)).toEqual([]);
+  });
+
   it('extracts the EDS semantic aliases declared at the light root', () => {
     const aliases = colourSchemeAliasDeclarations(edsVariables);
     expect(aliases).toContain('--eds-color-bg-neutral-surface: var(--eds-color-neutral-2)');

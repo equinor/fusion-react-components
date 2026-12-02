@@ -34,46 +34,6 @@ curl -fsSL https://bun.sh/install | bash
 bun install
 ```
 
-### Local dark-mode preview
-
-On the dark-mode PR branch, use the shared Verdaccio instance at `http://127.0.0.1:4873`.
-Start it and publish a commit-qualified Web Components snapshot first (see
-[equinor/fusion-web-components#2551](https://github.com/equinor/fusion-web-components/pull/2551)).
-Keep its verified `web-<web-short-sha>.json` and the registry's private `npmrc` in
-`~/.config/fusion-dark-mode/`.
-
-```sh
-bun scripts/dark-mode-preview.js check 090f40d9 ec11c849421411f069ed73335271041128dd1ed5
-bun scripts/dark-mode-preview.js publish 090f40d9 ec11c849421411f069ed73335271041128dd1ed5
-```
-
-These commands use Web commit `090f40d9` and React source `ec11c849`, which includes the
-theme inheritance fix. Omit the full React commit to use `HEAD` for a new snapshot.
-`check` installs exact upstream versions in a disposable checkout, verifies the registry URLs
-and integrity hashes, then lints, builds, tests and packs without publishing. `publish` verifies
-an existing matching manifest with a clean consumer install and reuses it. For a new snapshot,
-it runs the same build checks, publishes under `dark-mode-<react-short-sha>-<web-short-sha>`,
-verifies a clean install and writes a private `react-<react-short-sha>-<web-short-sha>.json`.
-It does not replace existing versions, manifests, `dark-mode` or `latest`.
-
-In a disposable Bun consumer checkout, with no existing `.npmrc`, point Bun at the same
-registry. Use exact `packages[name].version` values from `react-ec11c849-090f40d9.json`
-and `web-090f40d9.json` for direct preview dependencies. React snapshot tarballs already
-pin their Web snapshot dependencies. Do not globally override incompatible transitive ranges.
-
-```sh
-ln -s "$HOME/.config/fusion-dark-mode/npmrc" .npmrc
-bun install --registry=http://127.0.0.1:4873/
-unlink .npmrc
-```
-
-Confirm the preview entries in the scratch lockfile match the manifests' versions and
-integrities and use the loopback registry.
-Keep the web components' published `@equinor/fusion-web-theme` `^0.1.12` dependency; use the
-React preview's `0.2.0` only where the consumer's range admits it.
-Do not commit the npmrc, preview overrides or lockfile changes. The normal install, CI and
-public release still use the public registry.
-
 ## Start Storybook
 
 StoryBook is not handling too well composite libraries, so a clean build is needed
@@ -91,7 +51,7 @@ The decorator in `storybook/.storybook/preview.tsx` always sets an explicit `lig
 For System it resolves `prefers-color-scheme` with `matchMedia` and updates the attribute when
 the OS setting changes, as the portal does.
 `ThemeProvider` inherits it, and content portaled to `body` follows it too. The body uses the EDS
-neutral surface background and text colours from `preview-head.html`.
+neutral canvas background and text colours from `preview-head.html`.
 Follow the EDS
 [colour scheme detection](https://eds.equinor.com/docs/foundation/colour/getting_started#colour-scheme-detection)
 guidance.

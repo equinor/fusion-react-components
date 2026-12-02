@@ -92,7 +92,7 @@ describe('classic EDS colour mapping', () => {
     const declarations = classicColourDeclarations().replace(/\s/g, '');
     expect(css).toContain(`[data-color-scheme="dark"]{${declarations}}`);
     expect(css).toContain(
-      `@media(prefers-color-scheme:dark){:root:not([data-color-scheme="light"]){${declarations}}}`,
+      `@media(prefers-color-scheme:dark){:root:not([data-color-scheme="light"]){color-scheme:dark;${declarations}}}`,
     );
     expect(css).toContain('[data-color-scheme="light"]{--eds_text__static_icons__default:initial;');
     expect(css).not.toMatch(/(^|})(:root|html)[,{]/);

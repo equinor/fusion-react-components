@@ -13,9 +13,10 @@ const ALIAS = /^(--eds-color-[\w-]+)\s*:\s*(var\(--eds-color-[\w-]+\))$/;
  * resolved to light values.
  *
  * @param source - The raw `@equinor/eds-tokens/css/variables.css` text, formatted or minified.
- * @returns The alias declarations, without trailing semicolons.
+ * @returns The alias declarations, without trailing semicolons, or an empty list for a stubbed import.
  */
-export const colourSchemeAliasDeclarations = (source: string): string[] => {
+export const colourSchemeAliasDeclarations = (source: unknown): string[] => {
+  if (typeof source !== 'string') return [];
   const declarations: string[] = [];
   for (const [, selector, body] of source.matchAll(RULE)) {
     if (selector.replace(/\s|["']/g, '') !== LIGHT_ROOT) continue;

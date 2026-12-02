@@ -350,7 +350,16 @@ The mapping applies only where the tokens select dark: `[data-color-scheme="dark
 without `data-color-scheme="light"` when the system prefers dark. Light mode keeps the classic
 colours, and a nested `[data-color-scheme="light"]` resets the mapping.
 
-Hosts that render their own global styles can use the same mapping:
+Hosts that render their own global styles should use `classicColourSchemeStyles()` after the EDS
+stylesheet. It handles the OS preference, native controls, and resets for nested light scopes:
+
+```ts
+import { classicColourSchemeStyles } from '@equinor/fusion-react-styles';
+
+const globalCss = classicColourSchemeStyles();
+```
+
+For hosts that need to compose their own rules, the individual exports are:
 
 - `classicColourVariables`: legacy property name → EDS colour variable name.
 - `classicScrimColour`: the EDS backdrop colour at 60% opacity.
@@ -361,15 +370,8 @@ Hosts that render their own global styles can use the same mapping:
   The shared white-text property is dark in dark mode because contained buttons use it on light
   fills. Render these rules globally, not under a dark selector; light mode is unaffected.
 - `classicColourDeclarations()`: the shared dark surface roles and legacy mappings. Put
-  these declarations after the EDS variables under your dark selector only.
-- `classicColourSchemeStyles()`: the complete dark-scoped rules that `EdsTokens` renders.
-
-```ts
-import { classicColourDeclarations, classicOverlayTextStyles } from '@equinor/fusion-react-styles';
-
-const globalCss = `[data-color-scheme="dark"] { ${classicColourDeclarations()} }
-${classicOverlayTextStyles}`;
-```
+  these declarations after the EDS variables under your dark selector only. If you support nested
+  light scopes, reset the legacy mappings at those boundaries.
 
 ### `useTheme<T>()`
 
