@@ -145,14 +145,14 @@
       "devDependencies": {
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-icons": "^1.6.0",
-        "@equinor/fusion-observable": "^9.2.6",
+        "@equinor/fusion-observable": "^9.2.7",
         "@types/react": "^19.3.0",
         "react": "^19.3.1",
       },
       "peerDependencies": {
         "@equinor/eds-core-react": "^2",
         "@equinor/eds-icons": "^1",
-        "@equinor/fusion-observable": "^9.2.6",
+        "@equinor/fusion-observable": "^9.2.7",
         "react": "^18 || ^19",
         "react-dom": "^18 || ^19",
       },
@@ -378,7 +378,7 @@
       "devDependencies": {
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-tokens": "^2.3.2",
-        "@equinor/fusion-observable": "^9.2.6",
+        "@equinor/fusion-observable": "^9.2.7",
         "@types/react": "^19.3.0",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -388,7 +388,7 @@
       "peerDependencies": {
         "@equinor/eds-core-react": "^2",
         "@equinor/eds-tokens": "^2",
-        "@equinor/fusion-observable": "^9.2.6",
+        "@equinor/fusion-observable": "^9.2.7",
         "react": "^18 || ^19",
         "react-dom": "^18 || ^19",
         "styled-components": "^6.6.0",
@@ -483,7 +483,7 @@
         "@babel/preset-env": "^8.1.4",
         "@babel/preset-react": "^8.0.1",
         "@babel/preset-typescript": "^8.0.7",
-        "@equinor/fusion-observable": "^9.2.6",
+        "@equinor/fusion-observable": "^9.2.7",
         "@equinor/fusion-wc-avatar": "^4.0.0",
         "@equinor/fusion-wc-icon": "^2.4.4",
         "@faker-js/faker": "^10.6.0",
@@ -835,7 +835,7 @@
 
     "@equinor/fusion-framework-react-module": ["@equinor/fusion-framework-react-module@4.0.7", "", { "dependencies": { "@equinor/fusion-framework-module": "^6.2.0" }, "peerDependencies": { "@types/react": "^18.0.0 || ^19.0.0", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react", "react-dom"] }, "sha512-8q5HjEuuxtC7Np07soASlquKH9agdQnt0RjaxMFquSU8tpvcZdDnpRojTEmM3gyEIRXopoxUru2ulh68yzbr2A=="],
 
-    "@equinor/fusion-observable": ["@equinor/fusion-observable@9.2.6", "", { "dependencies": { "immer": "^11.0.0", "rxjs": "^7.8.1", "uuid": "^14.0.0" }, "peerDependencies": { "@types/react": "^18.0.0 || ^19.0.0", "react": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-cuvV4UzOEwTvoh1OrEisnKTCuT2Qciij5Msc3UASMpfy17T5P2P7rpeNNyv+n1t5OWgZ9YDbbhqdg8GVO4CJjg=="],
+    "@equinor/fusion-observable": ["@equinor/fusion-observable@9.2.7", "", { "dependencies": { "immer": "^11.0.0", "rxjs": "^7.8.1", "uuid": "^14.0.0" }, "peerDependencies": { "@types/react": "^18.0.0 || ^19.0.0", "react": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-axgeHq3/AamazrITP/xR8pYx5mUU7r3XHMOv+gMvbOyfLaMnzHMu1LVInCvxZLazsjxvoE+uadnxmeFmHHT77g=="],
 
     "@equinor/fusion-react-ag-grid-person-cell": ["@equinor/fusion-react-ag-grid-person-cell@workspace:packages/ag-grid-person-cell"],
 
