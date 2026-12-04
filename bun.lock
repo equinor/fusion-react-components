@@ -14,7 +14,7 @@
     },
     "components": {
       "name": "@equinor/fusion-react-components",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "dependencies": {
         "@equinor/fusion-react-person": "workspace:*",
       },
@@ -28,7 +28,7 @@
     },
     "packages/ag-grid-person-cell": {
       "name": "@equinor/fusion-react-ag-grid-person-cell",
-      "version": "6.0.0",
+      "version": "6.0.1",
       "dependencies": {
         "@equinor/fusion-react-person": "workspace:*",
         "@equinor/fusion-react-utils": "workspace:*",
@@ -44,7 +44,7 @@
       "peerDependencies": {
         "@equinor/eds-core-react": "^2",
         "@equinor/eds-tokens": "^2",
-        "@equinor/fusion-framework-react-ag-grid": "^37.1.6",
+        "@equinor/fusion-framework-react-ag-grid": "^37.1.5",
         "react": "^18 || ^19",
         "react-dom": "^18 || ^19",
         "styled-components": "^6",
@@ -52,7 +52,7 @@
     },
     "packages/ag-grid-utils": {
       "name": "@equinor/fusion-react-ag-grid-utils",
-      "version": "34.0.0",
+      "version": "34.0.1",
       "devDependencies": {
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-icons": "^1.7.0",
@@ -67,7 +67,7 @@
         "@equinor/eds-core-react": "^2",
         "@equinor/eds-icons": "^1",
         "@equinor/eds-tokens": "^2",
-        "@equinor/fusion-framework-react-ag-grid": "^37.1.6",
+        "@equinor/fusion-framework-react-ag-grid": "^37.1.5",
         "react": "^18 || ^19",
         "react-dom": "^18 || ^19",
         "styled-components": "^6",
@@ -75,7 +75,7 @@
     },
     "packages/context-selector": {
       "name": "@equinor/fusion-react-context-selector",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "dependencies": {
         "@equinor/fusion-react-searchable-dropdown": "workspace:*",
         "@equinor/fusion-react-styles": "workspace:*",
@@ -93,7 +93,7 @@
     },
     "packages/date": {
       "name": "@equinor/fusion-react-date",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "dependencies": {
         "@equinor/fusion-react-utils": "workspace:*",
         "@equinor/fusion-wc-date": "^1.2.5",
@@ -108,7 +108,7 @@
     },
     "packages/errorboundary": {
       "name": "@equinor/fusion-react-errorboundary",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "dependencies": {
         "@equinor/fusion-react-styles": "workspace:*",
         "@equinor/fusion-react-utils": "workspace:*",
@@ -133,7 +133,7 @@
     },
     "packages/filter": {
       "name": "@equinor/fusion-react-filter",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "dependencies": {
         "@equinor/eds-tokens": "^2.3.2",
         "@equinor/fusion-react-utils": "workspace:*",
@@ -152,14 +152,14 @@
       "peerDependencies": {
         "@equinor/eds-core-react": "^2",
         "@equinor/eds-icons": "^1",
-        "@equinor/fusion-observable": "^9.2.7",
+        "@equinor/fusion-observable": "^9.2.6",
         "react": "^18 || ^19",
         "react-dom": "^18 || ^19",
       },
     },
     "packages/hanging-garden": {
       "name": "@equinor/fusion-react-hanging-garden",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "dependencies": {
         "@equinor/fusion-react-styles": "workspace:*",
         "date-fns": "4.4.0",
@@ -182,7 +182,7 @@
     },
     "packages/layout": {
       "name": "@equinor/fusion-react-layout",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "dependencies": {
         "@equinor/fusion-react-utils": "workspace:*",
         "@equinor/fusion-wc-layout": "^0.2.1",
@@ -198,7 +198,7 @@
     },
     "packages/list": {
       "name": "@equinor/fusion-react-list",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "dependencies": {
         "@equinor/fusion-react-utils": "workspace:*",
         "@equinor/fusion-wc-list": "^2.0.0",
@@ -213,7 +213,7 @@
     },
     "packages/markdown": {
       "name": "@equinor/fusion-react-markdown",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "dependencies": {
         "@equinor/fusion-react-utils": "workspace:*",
         "@equinor/fusion-wc-markdown": "^2.0.0",
@@ -228,7 +228,7 @@
     },
     "packages/person": {
       "name": "@equinor/fusion-react-person",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "dependencies": {
         "@equinor/fusion-react-utils": "workspace:*",
         "@equinor/fusion-wc-people": "^3.0.0",
@@ -244,7 +244,7 @@
     },
     "packages/ripple": {
       "name": "@equinor/fusion-react-ripple",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "dependencies": {
         "@equinor/fusion-react-utils": "workspace:*",
         "@equinor/fusion-wc-ripple": "^1.2.4",
@@ -259,7 +259,7 @@
     },
     "packages/searchable-dropdown": {
       "name": "@equinor/fusion-react-searchable-dropdown",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "dependencies": {
         "@equinor/fusion-react-utils": "workspace:*",
         "@equinor/fusion-wc-icon": "^2.4.4",
@@ -276,7 +276,7 @@
     },
     "packages/side-sheet": {
       "name": "@equinor/fusion-react-side-sheet",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "dependencies": {
         "re-resizable": "^6.9.11",
         "react-keyed-flatten-children": "^5.1.4",
@@ -302,7 +302,7 @@
     },
     "packages/skeleton": {
       "name": "@equinor/fusion-react-skeleton",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "dependencies": {
         "@equinor/fusion-react-utils": "workspace:*",
         "@equinor/fusion-wc-skeleton": "^3.0.0",
@@ -317,7 +317,7 @@
     },
     "packages/stepper": {
       "name": "@equinor/fusion-react-stepper",
-      "version": "4.0.0",
+      "version": "4.0.1",
       "devDependencies": {
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-icons": "^1.7.0",
@@ -337,7 +337,7 @@
     },
     "packages/styles": {
       "name": "@equinor/fusion-react-styles",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "dependencies": {
         "@equinor/eds-tokens": "^2.3.2",
         "@equinor/fusion-wc-theme": "^2.0.0",
@@ -371,7 +371,7 @@
     },
     "packages/tabs": {
       "name": "@equinor/fusion-react-tabs",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "dependencies": {
         "rxjs": "^7.8.2",
       },
@@ -388,7 +388,7 @@
       "peerDependencies": {
         "@equinor/eds-core-react": "^2",
         "@equinor/eds-tokens": "^2",
-        "@equinor/fusion-observable": "^9.2.7",
+        "@equinor/fusion-observable": "^9.2.6",
         "react": "^18 || ^19",
         "react-dom": "^18 || ^19",
         "styled-components": "^6.6.0",
@@ -396,7 +396,7 @@
     },
     "packages/textarea": {
       "name": "@equinor/fusion-react-textarea",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "dependencies": {
         "@equinor/fusion-react-utils": "workspace:*",
         "@equinor/fusion-wc-textarea": "^2.0.0",
@@ -419,7 +419,7 @@
     },
     "packages/utils": {
       "name": "@equinor/fusion-react-utils",
-      "version": "3.0.7",
+      "version": "3.0.8",
       "dependencies": {
         "date-fns": "^4.4.0",
       },

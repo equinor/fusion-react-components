@@ -1,5 +1,11 @@
 # Change Log
 
+## 34.0.1
+
+### Patch Changes
+
+- 05f41d6: Update development dependency versions.
+
 ## 34.0.0
 
 ### Major Changes

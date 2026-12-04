@@ -1,5 +1,11 @@
 # Change Log
 
+## 4.0.1
+
+### Patch Changes
+
+- 05f41d6: Update development dependency versions.
+
 ## 4.0.0
 
 ### Major Changes
