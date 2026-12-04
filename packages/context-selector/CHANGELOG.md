@@ -1,5 +1,16 @@
 # Change Log
 
+## 3.0.1
+
+### Patch Changes
+
+- 05f41d6: Update development dependency versions.
+- Updated dependencies [05f41d6]
+- Updated dependencies [05f41d6]
+  - @equinor/fusion-react-styles@3.0.1
+  - @equinor/fusion-react-searchable-dropdown@3.0.1
+  - @equinor/fusion-react-utils@3.0.8
+
 ## 3.0.0
 
 ### Major Changes

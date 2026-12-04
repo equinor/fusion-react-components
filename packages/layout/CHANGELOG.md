@@ -1,5 +1,13 @@
 # @equinor/fusion-react-layout
 
+## 1.0.1
+
+### Patch Changes
+
+- 05f41d6: Update development dependency versions.
+- Updated dependencies [05f41d6]
+  - @equinor/fusion-react-utils@3.0.8
+
 ## 1.0.0
 
 ### Major Changes

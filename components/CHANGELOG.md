@@ -1,5 +1,13 @@
 # @equinor/fusion-react-components
 
+## 2.0.1
+
+### Patch Changes
+
+- 05f41d6: Update development dependency versions.
+- Updated dependencies [05f41d6]
+  - @equinor/fusion-react-person@3.0.1
+
 ## 2.0.0
 
 ### Major Changes

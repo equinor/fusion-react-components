@@ -1,5 +1,11 @@
 # Change Log
 
+## 3.0.8
+
+### Patch Changes
+
+- 05f41d6: Update development dependency versions.
+
 ## 3.0.7
 
 ### Patch Changes
