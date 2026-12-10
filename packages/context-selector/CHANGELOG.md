@@ -1,5 +1,12 @@
 # Change Log
 
+## 3.0.2
+
+### Patch Changes
+
+- Updated dependencies [4796916]
+  - @equinor/fusion-react-styles@3.0.2
+
 ## 3.0.1
 
 ### Patch Changes

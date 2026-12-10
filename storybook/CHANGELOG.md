@@ -1,5 +1,29 @@
 # Change Log
 
+## 6.0.14
+
+### Patch Changes
+
+- 5cc8ef1: Update Storybook's Vite React plugin.
+- 5cc8ef1: Update Babel preset dependencies.
+- 05f41d6: Update Storybook tooling to 10.6.9.
+- 5cc8ef1: Update Vite used by Storybook.
+- 5cc8ef1: Update the Storybook Babel React preset.
+- 5cc8ef1: Update Playwright used by Storybook tooling.
+- 5cc8ef1: Update Babel core in Storybook tooling.
+- 5cc8ef1: Update Babel preset dependencies.
+- Updated dependencies [4796916]
+  - @equinor/fusion-react-ag-grid-person-cell@6.0.2
+  - @equinor/fusion-react-ag-grid-utils@34.0.2
+  - @equinor/fusion-react-errorboundary@3.0.2
+  - @equinor/fusion-react-filter@3.0.2
+  - @equinor/fusion-react-side-sheet@3.0.2
+  - @equinor/fusion-react-stepper@4.0.2
+  - @equinor/fusion-react-styles@3.0.2
+  - @equinor/fusion-react-tabs@3.0.2
+  - @equinor/fusion-react-context-selector@3.0.2
+  - @equinor/fusion-react-hanging-garden@3.0.2
+
 ## 6.0.13
 
 ### Patch Changes
