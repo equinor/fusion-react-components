@@ -1,5 +1,11 @@
 # Change Log
 
+## 6.0.2
+
+### Patch Changes
+
+- 4796916: Update styled-components to 6.7.0.
+
 ## 6.0.1
 
 ### Patch Changes

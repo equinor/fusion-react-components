@@ -1,5 +1,13 @@
 # Change Log
 
+## 3.0.2
+
+### Patch Changes
+
+- 4796916: Update styled-components to 6.7.0.
+- Updated dependencies [4796916]
+  - @equinor/fusion-react-styles@3.0.2
+
 ## 3.0.1
 
 ### Patch Changes
