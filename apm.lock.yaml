@@ -1,6 +1,6 @@
 lockfile_version: '2'
-generated_at: '2026-12-01T05:35:41.327021+00:00'
-apm_version: 0.36.1
+generated_at: '2026-12-10T08:33:04.653385+00:00'
+apm_version: 0.33.0
 dependencies:
 - repo_url: equinor/fusion-skills
   name: fusion-core-services
@@ -14,7 +14,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-core-services
   - .agents/skills/fusion-core-services/CHANGELOG.md
-  - .agents/skills/fusion-core-services/LICENSE
   - .agents/skills/fusion-core-services/SKILL.md
   - .agents/skills/fusion-core-services/agents/service-router.md
   - .agents/skills/fusion-core-services/assets/fusion-apps-endpoint-catalog.md
@@ -57,7 +56,6 @@ dependencies:
   - .agents/skills/fusion-core-services/references/fusion-tasks.md
   deployed_file_hashes:
     .agents/skills/fusion-core-services/CHANGELOG.md: sha256:fec46c2d6f6c48c297e190ad869c3e0e0213751548e008b9c26fabdaf8d35750
-    .agents/skills/fusion-core-services/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-core-services/SKILL.md: sha256:8aa23fee1b3762b9c31c9c33bd7bdf80202587e5ecea20cf3fd7c24a15dd5551
     .agents/skills/fusion-core-services/agents/service-router.md: sha256:982999e70ca02ec8f7c17e5f67894dc1d9d1e7c6640afd25853add6bd0a648e2
     .agents/skills/fusion-core-services/assets/fusion-apps-endpoint-catalog.md: sha256:105f756de1c3e4eef3736ffd5121e73a832f152a74330e4a8a8919af2996eb79
@@ -101,11 +99,7 @@ dependencies:
   content_hash: sha256:81423f26dbdc0c9c56c221ce1064a859dc2a1a03b5c753350ac22f338a17b8ea
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:36+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:57+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-dependency-review
   host: github.com
@@ -118,7 +112,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-dependency-review
   - .agents/skills/fusion-dependency-review/CHANGELOG.md
-  - .agents/skills/fusion-dependency-review/LICENSE
   - .agents/skills/fusion-dependency-review/SKILL.md
   - .agents/skills/fusion-dependency-review/agents/code-quality-advisor.md
   - .agents/skills/fusion-dependency-review/agents/impact-advisor.md
@@ -142,7 +135,6 @@ dependencies:
   - .agents/skills/fusion-dependency-review/references/upgrade-migration.md
   deployed_file_hashes:
     .agents/skills/fusion-dependency-review/CHANGELOG.md: sha256:97ea1a88db0be7c0a345e9ee46c7d51dc7ebd99a603777c2a8340c526af82861
-    .agents/skills/fusion-dependency-review/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-dependency-review/SKILL.md: sha256:75e7b3598c838b4436a5844b95014e378f338f4c90094e77e43c23d2fc1ce93c
     .agents/skills/fusion-dependency-review/agents/code-quality-advisor.md: sha256:83d83aa696549e4faaf4f1637093b14af523b87cf3e05e2f38cebb904120d235
     .agents/skills/fusion-dependency-review/agents/impact-advisor.md: sha256:503e7c1d40d4c0731e5e551ced0cc1f78a3deade2a5f44b2a645b9362943f394
@@ -167,11 +159,7 @@ dependencies:
   content_hash: sha256:d7a02a46e225aabfa0039f509242a348a4526206de81598ef379e3326878ce22
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:58+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-design
   host: github.com
@@ -184,7 +172,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-design
   - .agents/skills/fusion-design/CHANGELOG.md
-  - .agents/skills/fusion-design/LICENSE
   - .agents/skills/fusion-design/SKILL.md
   - .agents/skills/fusion-design/assets/DESIGN.md.hbs
   - .agents/skills/fusion-design/references/actions.md
@@ -201,7 +188,6 @@ dependencies:
   - .agents/skills/fusion-design/scripts/check-design-invariants.ts
   deployed_file_hashes:
     .agents/skills/fusion-design/CHANGELOG.md: sha256:a3fea85878f8bb5806cd1ad1fe31e53a456986486f5fb72e3bbc532f8997b2a1
-    .agents/skills/fusion-design/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-design/SKILL.md: sha256:93f5f09cb6c367130606a4d23f06f159b29f0b874d940e621afb29c34ee9f041
     .agents/skills/fusion-design/assets/DESIGN.md.hbs: sha256:17cbf29c59d9f26a3954ded144cd1e8f4e71f8e11f63961c2ada11fa159dce9f
     .agents/skills/fusion-design/references/actions.md: sha256:02c9bc11ff14175c8cccc6477fc3e4c533a3dd632f0eda612f1fd1d418c1aa80
@@ -219,11 +205,7 @@ dependencies:
   content_hash: sha256:c779ef456db18038660ee78bc71c7df3d561a661cca75179b0f39f6a5fe52499
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:58+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-framework-testing
   host: github.com
@@ -236,7 +218,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-framework-testing
   - .agents/skills/fusion-framework-testing/CHANGELOG.md
-  - .agents/skills/fusion-framework-testing/LICENSE
   - .agents/skills/fusion-framework-testing/SKILL.md
   - .agents/skills/fusion-framework-testing/references/browser-mode-and-migration.md
   - .agents/skills/fusion-framework-testing/references/end-to-end-journeys.md
@@ -248,7 +229,6 @@ dependencies:
   - .agents/skills/fusion-framework-testing/references/troubleshooting.md
   deployed_file_hashes:
     .agents/skills/fusion-framework-testing/CHANGELOG.md: sha256:b7ee103935a5881947fe3992fc17b20eb871feacdf24bab81c70670554f0e354
-    .agents/skills/fusion-framework-testing/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-framework-testing/SKILL.md: sha256:8c61a6ab01d5b83c15e99761c7b51f03096d23f8df40a6f284e8dcffa5057f40
     .agents/skills/fusion-framework-testing/references/browser-mode-and-migration.md: sha256:dd0f4609024b9993201ae5241f1c498bf4f43dacf236b6e1287cbeae0ecdbf53
     .agents/skills/fusion-framework-testing/references/end-to-end-journeys.md: sha256:6e739e86292bbd195da1329358c78516bb0f80a85e0ce83bf7b8dc9132f10880
@@ -261,11 +241,7 @@ dependencies:
   content_hash: sha256:833b27bfd874e8d419eda97ed9c657c3004cb3effb021ce6f225962e0e3f36e4
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:59+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-github-review-resolution
   host: github.com
@@ -278,7 +254,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-github-review-resolution
   - .agents/skills/fusion-github-review-resolution/CHANGELOG.md
-  - .agents/skills/fusion-github-review-resolution/LICENSE
   - .agents/skills/fusion-github-review-resolution/SKILL.md
   - .agents/skills/fusion-github-review-resolution/assets/add-pull-request-review-thread-reply.graphql
   - .agents/skills/fusion-github-review-resolution/assets/partials/agent-content/README.md
@@ -301,7 +276,6 @@ dependencies:
   - .agents/skills/fusion-github-review-resolution/scripts/resolve-review-comments.sh
   deployed_file_hashes:
     .agents/skills/fusion-github-review-resolution/CHANGELOG.md: sha256:f7f62c87b7e9e5b1f22b51ac967e91e5cfb0fc7afba03a2fc196742d0635892a
-    .agents/skills/fusion-github-review-resolution/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-github-review-resolution/SKILL.md: sha256:27542d654633dca511e0b72a13cdd6458529aedf13342bf0fd084abf7795e9e0
     .agents/skills/fusion-github-review-resolution/assets/add-pull-request-review-thread-reply.graphql: sha256:2a3df423bef5bcf94012944a51f4f37770c7ba58d80ee5197ac24f755fdaafc3
     .agents/skills/fusion-github-review-resolution/assets/partials/agent-content/README.md: sha256:ded434be3a1c87aa03d1b44c8e4f281805bee44e16e0969a628ab3e820147c22
@@ -325,11 +299,7 @@ dependencies:
   content_hash: sha256:a9a033c90c2363177340d27f6fb0a6b780cb8adf6940c052e66002504e448d71
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:59+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-issue-solving
   host: github.com
@@ -342,14 +312,12 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-issue-solving
   - .agents/skills/fusion-issue-solving/CHANGELOG.md
-  - .agents/skills/fusion-issue-solving/LICENSE
   - .agents/skills/fusion-issue-solving/SKILL.md
   - .agents/skills/fusion-issue-solving/assets/issue-solving-checklist.md
   - .agents/skills/fusion-issue-solving/references/human-first-output.md
   - .agents/skills/fusion-issue-solving/references/pr-preparation.md
   deployed_file_hashes:
     .agents/skills/fusion-issue-solving/CHANGELOG.md: sha256:75e96c8d780e4d09fa145e8b27eb5203d11ef465d6807fafdc91d3c6c5becce1
-    .agents/skills/fusion-issue-solving/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-issue-solving/SKILL.md: sha256:098d01fed66107ab7d8d4bf12f9601a02c7bf7be021f377be154b0785bfff0f6
     .agents/skills/fusion-issue-solving/assets/issue-solving-checklist.md: sha256:29ccd26f8afa7c12f5d4831fea2021ea3b80229f05d51a24cfef3841d3e665fb
     .agents/skills/fusion-issue-solving/references/human-first-output.md: sha256:78dfe4884d425e1f32da9122c418250673c24a1476deb605cf4ebd40adc75528
@@ -357,11 +325,7 @@ dependencies:
   content_hash: sha256:51dfd4e3f2359ab402be84c1553fff250a9680ec33e48716187b98c374e2aeba
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:00+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-issue-task-planning
   host: github.com
@@ -374,7 +338,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-issue-task-planning
   - .agents/skills/fusion-issue-task-planning/CHANGELOG.md
-  - .agents/skills/fusion-issue-task-planning/LICENSE
   - .agents/skills/fusion-issue-task-planning/SKILL.md
   - .agents/skills/fusion-issue-task-planning/assets/README.md
   - .agents/skills/fusion-issue-task-planning/assets/follow-up-questions.md
@@ -389,7 +352,6 @@ dependencies:
   - .agents/skills/fusion-issue-task-planning/references/technical-plan.md
   deployed_file_hashes:
     .agents/skills/fusion-issue-task-planning/CHANGELOG.md: sha256:77ee12a55452baa2f9ff8a946f30d5e020b474077d7d559621d5067df5af90b9
-    .agents/skills/fusion-issue-task-planning/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-issue-task-planning/SKILL.md: sha256:677dec1d9875099fc52e9ddfbdff9e15a29471ce5e3b0b646aa9a0af257352be
     .agents/skills/fusion-issue-task-planning/assets/README.md: sha256:14051d77680304124569434e25bb1f1d3c267926c2e6960bd7bfc207a6d4faac
     .agents/skills/fusion-issue-task-planning/assets/follow-up-questions.md: sha256:57d01988019cfa93415139c76f29d4fafc1d0e3afec15af81ead35984dd17dff
@@ -405,11 +367,7 @@ dependencies:
   content_hash: sha256:c168f5df2f5351125f8ca06de2a774b15951adb46f703fb4e3a42b893cf497e8
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:00+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-mcp
   host: github.com
@@ -422,7 +380,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-mcp
   - .agents/skills/fusion-mcp/CHANGELOG.md
-  - .agents/skills/fusion-mcp/LICENSE
   - .agents/skills/fusion-mcp/SKILL.md
   - .agents/skills/fusion-mcp/assets/bug-report-template.md.hbs
   - .agents/skills/fusion-mcp/assets/partials/agent-content/README.md
@@ -435,7 +392,6 @@ dependencies:
   - .agents/skills/fusion-mcp/references/vscode-mcp-config.md
   deployed_file_hashes:
     .agents/skills/fusion-mcp/CHANGELOG.md: sha256:998567ea3e1d7f28ed7f6a0e2648e44a290386fe16ec9d8be844214f90649544
-    .agents/skills/fusion-mcp/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-mcp/SKILL.md: sha256:909e6e6d4a0635250fec8dcac2002cb50b4ed7b2aae9b5e5f51227818dc0e9d1
     .agents/skills/fusion-mcp/assets/bug-report-template.md.hbs: sha256:7b550543dc293e1d1e83357250b1191de660d57c4b00f7ad5ddee7673e694372
     .agents/skills/fusion-mcp/assets/partials/agent-content/README.md: sha256:ded434be3a1c87aa03d1b44c8e4f281805bee44e16e0969a628ab3e820147c22
@@ -449,11 +405,7 @@ dependencies:
   content_hash: sha256:91a41672927f4447c954e39de3ec9c0bf6a97e268dd873fab9f635b09bd646f9
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:00+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-package-scribe
   host: github.com
@@ -466,7 +418,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-package-scribe
   - .agents/skills/fusion-package-scribe/CHANGELOG.md
-  - .agents/skills/fusion-package-scribe/LICENSE
   - .agents/skills/fusion-package-scribe/SKILL.md
   - .agents/skills/fusion-package-scribe/agents/documenter.agent.md
   - .agents/skills/fusion-package-scribe/agents/orchestrator.agent.md
@@ -479,7 +430,6 @@ dependencies:
   - .agents/skills/fusion-package-scribe/references/tsdoc-checklist.md
   deployed_file_hashes:
     .agents/skills/fusion-package-scribe/CHANGELOG.md: sha256:62cd1119a75627f5c8e0c822284e21d74f6eca99589422a81365882d1b756d44
-    .agents/skills/fusion-package-scribe/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-package-scribe/SKILL.md: sha256:78324933bbe1b26e230142e12e1727d85f8cbd485e61401fc4f045721f676d46
     .agents/skills/fusion-package-scribe/agents/documenter.agent.md: sha256:b42b81dcbe7d7b6086117c8981290ffc7b7220dbd1ef6d24b589b0dfaaa6fc17
     .agents/skills/fusion-package-scribe/agents/orchestrator.agent.md: sha256:00b99bc63cd25453c0d95686add0e441c1deaf61c7671c3dcfff867943c0f570
@@ -493,11 +443,7 @@ dependencies:
   content_hash: sha256:169846961a135e2c80c666814300190a29c464696293c3511182ef41e322cd44
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:00+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-pm-mcp
   host: github.com
@@ -510,7 +456,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-pm-mcp
   - .agents/skills/fusion-pm-mcp/CHANGELOG.md
-  - .agents/skills/fusion-pm-mcp/LICENSE
   - .agents/skills/fusion-pm-mcp/SKILL.md
   - .agents/skills/fusion-pm-mcp/assets/bug-report-template.md.hbs
   - .agents/skills/fusion-pm-mcp/assets/partials/agent-content/README.md
@@ -522,7 +467,6 @@ dependencies:
   - .agents/skills/fusion-pm-mcp/references/vscode-mcp-config.md
   deployed_file_hashes:
     .agents/skills/fusion-pm-mcp/CHANGELOG.md: sha256:01c1b1d7898b71978247edb72f45a7256c5206ab8680a5e502d596d9e16c95ac
-    .agents/skills/fusion-pm-mcp/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-pm-mcp/SKILL.md: sha256:1cf423b9ee86edd8fbb81ca4549320b440069e359e34f8026c2d7f7d1e587f59
     .agents/skills/fusion-pm-mcp/assets/bug-report-template.md.hbs: sha256:94cdba33e7da40d7458d4e699460d449685d2eb9d127a4a306d61272b731ab0e
     .agents/skills/fusion-pm-mcp/assets/partials/agent-content/README.md: sha256:ded434be3a1c87aa03d1b44c8e4f281805bee44e16e0969a628ab3e820147c22
@@ -535,11 +479,7 @@ dependencies:
   content_hash: sha256:75d04ee1245b96551408d9e47b91a40252fa58fbdfa68a2eb0baebee192d2e30
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:00+00:00'
 - repo_url: equinor/fusion-skills
   name: equinor-design-system
   host: github.com
@@ -552,7 +492,6 @@ dependencies:
   deployed_files:
   - .agents/skills/equinor-design-system
   - .agents/skills/equinor-design-system/CHANGELOG.md
-  - .agents/skills/equinor-design-system/LICENSE
   - .agents/skills/equinor-design-system/SKILL.md
   - .agents/skills/equinor-design-system/references/colors.md
   - .agents/skills/equinor-design-system/references/elevation.md
@@ -562,7 +501,6 @@ dependencies:
   - .agents/skills/equinor-design-system/references/typography.md
   deployed_file_hashes:
     .agents/skills/equinor-design-system/CHANGELOG.md: sha256:fc42f83c30478a99569fce5c90b994d6d529dd943d9a95a0f65524b35509547c
-    .agents/skills/equinor-design-system/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/equinor-design-system/SKILL.md: sha256:08a378e16853e312f1b16257fe17ee02383bc747e85356b654a7e4a8e66aa503
     .agents/skills/equinor-design-system/references/colors.md: sha256:c1189836fd00a239a43506ba2cc041329dc72d576b464033c0fa21b7bc010eb3
     .agents/skills/equinor-design-system/references/elevation.md: sha256:df5ddb1b8f90d768fc5e039d4f4639af401e084d4c0d6fe982b41ca4b8b277dd
@@ -573,11 +511,7 @@ dependencies:
   content_hash: sha256:0be4eb5f83ad5794d8d16f3c56b87705354b35598becf834a03426ed5a10ec5c
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:36+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:57+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-code-conventions
   host: github.com
@@ -590,7 +524,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-code-conventions
   - .agents/skills/fusion-code-conventions/CHANGELOG.md
-  - .agents/skills/fusion-code-conventions/LICENSE
   - .agents/skills/fusion-code-conventions/SKILL.md
   - .agents/skills/fusion-code-conventions/agents/constitution.agent.md
   - .agents/skills/fusion-code-conventions/agents/csharp.agent.md
@@ -608,7 +541,6 @@ dependencies:
   - .agents/skills/fusion-code-conventions/references/typescript.conventions.md
   deployed_file_hashes:
     .agents/skills/fusion-code-conventions/CHANGELOG.md: sha256:a5c6ef03b3859dbf8756457f9332623d857ca74fec3c86789b227b73b4f956c7
-    .agents/skills/fusion-code-conventions/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-code-conventions/SKILL.md: sha256:831c2639cc51e54048689041986ab08c44a3f49416df05cb69d5b0fde16f1de5
     .agents/skills/fusion-code-conventions/agents/constitution.agent.md: sha256:8b2da23ce10b662c0414f789aad330cbaf05a724da799d550dcf977bb7884de0
     .agents/skills/fusion-code-conventions/agents/csharp.agent.md: sha256:0fcc7f7a711239cebe22e02c1468fde80e2d381ec018665a844dddd4d312f631
@@ -627,11 +559,7 @@ dependencies:
   content_hash: sha256:ebaad83a56ff4b98991c8813ee5472c9e1bbf7e7e52a728ff4528b91fb38c810
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:36+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:57+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-research
   host: github.com
@@ -644,7 +572,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-research
   - .agents/skills/fusion-research/CHANGELOG.md
-  - .agents/skills/fusion-research/LICENSE
   - .agents/skills/fusion-research/SKILL.md
   - .agents/skills/fusion-research/agents/backend-code.agent.md
   - .agents/skills/fusion-research/agents/docs.agent.md
@@ -663,7 +590,6 @@ dependencies:
   - .agents/skills/fusion-research/references/skills.query.md
   deployed_file_hashes:
     .agents/skills/fusion-research/CHANGELOG.md: sha256:d3d05843fc61d070f301dbd37f240b8f3b28e53b74c3b5c53199e5d4943fa8ee
-    .agents/skills/fusion-research/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-research/SKILL.md: sha256:3da1a0509d2f66b3fe7c72e8a7da527929011719551c89ee1d1f57378a0d9d0c
     .agents/skills/fusion-research/agents/backend-code.agent.md: sha256:80accee6ea862ca5f36239ff53f4466a77f1ec4e6425477e34adcd6c0d1d1758
     .agents/skills/fusion-research/agents/docs.agent.md: sha256:29242aa3d31dcd48d47f8e066098556bcc1a30e7ed43a6d1b5983f23984b3844
@@ -683,11 +609,7 @@ dependencies:
   content_hash: sha256:759f5dfe55794df76dc1789236148ff2e5bd42137274b12290b5a0dfe3aadbda
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:00+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion
   host: github.com
@@ -700,22 +622,16 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion
   - .agents/skills/fusion/CHANGELOG.md
-  - .agents/skills/fusion/LICENSE
   - .agents/skills/fusion/SKILL.md
   - .agents/skills/fusion/references/first-contact.md
   deployed_file_hashes:
     .agents/skills/fusion/CHANGELOG.md: sha256:997112d13d507fd3eaf2299aa75dfde956c2eb1fda4b951634425d41efc2fa10
-    .agents/skills/fusion/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion/SKILL.md: sha256:b39d6e6fbc5d508fc3e3982e48f2272abf7e5eb5f284b685e1cfcc27f516e357
     .agents/skills/fusion/references/first-contact.md: sha256:78d8253b1ab821a243a5a8fd33dae737fe230f12e12978fb9624fa8cccbeabf1
   content_hash: sha256:e73deeccf7cf2d2b40734b4621396a3ed12ea5c37ada60519c83ffb169cbd301
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:36+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:57+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-developer-app
   host: github.com
@@ -728,7 +644,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-developer-app
   - .agents/skills/fusion-developer-app/CHANGELOG.md
-  - .agents/skills/fusion-developer-app/LICENSE
   - .agents/skills/fusion-developer-app/SKILL.md
   - .agents/skills/fusion-developer-app/agents/code-quality.md
   - .agents/skills/fusion-developer-app/agents/data-display.md
@@ -766,7 +681,6 @@ dependencies:
   - .agents/skills/fusion-developer-app/references/validating-api-contracts.md
   deployed_file_hashes:
     .agents/skills/fusion-developer-app/CHANGELOG.md: sha256:6891437060a620f21376afa4565497a16c83cf3c0d6e6b2e5544f3073abc4405
-    .agents/skills/fusion-developer-app/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-developer-app/SKILL.md: sha256:33796c39f0158c339bdda922449fbeca8fded983ae4bf607bc1f753aa5ade9b4
     .agents/skills/fusion-developer-app/agents/code-quality.md: sha256:9fd1866f70d318e104ce99da333bde87015567af11a10904ae1dfd185617612e
     .agents/skills/fusion-developer-app/agents/data-display.md: sha256:d5eff3ae48d6f05ae21e1af7fd1ca15b7291994a13df558126e49b9a9d9b33c2
@@ -805,11 +719,7 @@ dependencies:
   content_hash: sha256:11f2750aca5f231f0876e52c17ba2e90e951887f60d6fd50803c99a371e4688f
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:59+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-developer-portal
   host: github.com
@@ -822,7 +732,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-developer-portal
   - .agents/skills/fusion-developer-portal/CHANGELOG.md
-  - .agents/skills/fusion-developer-portal/LICENSE
   - .agents/skills/fusion-developer-portal/SKILL.md
   - .agents/skills/fusion-developer-portal/references/portal-analytics.md
   - .agents/skills/fusion-developer-portal/references/portal-architecture.md
@@ -832,7 +741,6 @@ dependencies:
   - .agents/skills/fusion-developer-portal/references/portal-scaffold.md
   deployed_file_hashes:
     .agents/skills/fusion-developer-portal/CHANGELOG.md: sha256:0c0cb6d334eed7083c03de6f3cfb26c0f46d19aab21b0354c873298517057dae
-    .agents/skills/fusion-developer-portal/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-developer-portal/SKILL.md: sha256:3c2f439e06a863a1cf4f777dfec2d4b2071b76080a7c8832afeadd7232808bc7
     .agents/skills/fusion-developer-portal/references/portal-analytics.md: sha256:fa5eb166f263232312a67faa96356bb22e43e8c4b53073da3b67bb93d614b62b
     .agents/skills/fusion-developer-portal/references/portal-architecture.md: sha256:60e357e1def70f6efab30bffa9d84a7480f6c47b0d968bc265b0bd6f4b1ce998
@@ -843,11 +751,7 @@ dependencies:
   content_hash: sha256:522bead22ff90f59bb4003019be8dd37179b05d8bfdc24782a3f5657a6416357
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:59+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-devtools
   host: github.com
@@ -860,7 +764,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-devtools
   - .agents/skills/fusion-devtools/CHANGELOG.md
-  - .agents/skills/fusion-devtools/LICENSE
   - .agents/skills/fusion-devtools/SECURITY.md
   - .agents/skills/fusion-devtools/SKILL.md
   - .agents/skills/fusion-devtools/references/agentic-patterns.md
@@ -870,7 +773,6 @@ dependencies:
   - .agents/skills/fusion-devtools/references/token-examples.md
   deployed_file_hashes:
     .agents/skills/fusion-devtools/CHANGELOG.md: sha256:73577a0f1c8619044708e662c583f62d4556d294d07585074e3ebafefebe7bc5
-    .agents/skills/fusion-devtools/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-devtools/SECURITY.md: sha256:dffc2993288047dad9c4b91d272ab7a0b637947e51f60f5e825d6305d8b580d8
     .agents/skills/fusion-devtools/SKILL.md: sha256:d21acdd5b117e81b6ceb5438386c74b6014c6221e9a4ebe6d64f56feaa331901
     .agents/skills/fusion-devtools/references/agentic-patterns.md: sha256:9ac9a4a0ac9937a21976a6d323231232debdaa25d2452dbfc99937b01f8ab64c
@@ -881,11 +783,7 @@ dependencies:
   content_hash: sha256:b4b757963d68b2afea1e939073a4759547eaf4ae48478d68a6800907cf662e0a
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:59+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-help-api
   host: github.com
@@ -898,7 +796,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-help-api
   - .agents/skills/fusion-help-api/CHANGELOG.md
-  - .agents/skills/fusion-help-api/LICENSE
   - .agents/skills/fusion-help-api/SKILL.md
   - .agents/skills/fusion-help-api/references/api-endpoints.md
   - .agents/skills/fusion-help-api/references/api-quick-reference.md
@@ -908,7 +805,6 @@ dependencies:
   - .agents/skills/fusion-help-api/references/service-discovery.md
   deployed_file_hashes:
     .agents/skills/fusion-help-api/CHANGELOG.md: sha256:5bb31bfab9834d8bf6bfda5131ab969f2ece73bc6ca5594312c5c296fee3bd84
-    .agents/skills/fusion-help-api/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-help-api/SKILL.md: sha256:8d2070163c727171ccf510f074b8eba00b4885e2cb594b3e63193813a94abbf5
     .agents/skills/fusion-help-api/references/api-endpoints.md: sha256:02d6a344e4ca2a953a51e7bc5b738c5566c0001dbe327a09776741f805a1fff5
     .agents/skills/fusion-help-api/references/api-quick-reference.md: sha256:610f331e57b88ae29a6318d1d0e39cf60defb4068cee36a977d5e598e832b07f
@@ -919,11 +815,7 @@ dependencies:
   content_hash: sha256:0a5ed2b8d76b51be70f1693b6b9f34d63ba74831df1514c0a4c9e7a02ef1bdc9
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:59+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-help-docs
   host: github.com
@@ -936,7 +828,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-help-docs
   - .agents/skills/fusion-help-docs/CHANGELOG.md
-  - .agents/skills/fusion-help-docs/LICENSE
   - .agents/skills/fusion-help-docs/SKILL.md
   - .agents/skills/fusion-help-docs/assets/article-template.md.hbs
   - .agents/skills/fusion-help-docs/assets/capture-story-helper.ts
@@ -951,7 +842,6 @@ dependencies:
   - .agents/skills/fusion-help-docs/references/screenshots-and-validation.md
   deployed_file_hashes:
     .agents/skills/fusion-help-docs/CHANGELOG.md: sha256:2f49c5aeed3ff7456062c3264cba3fd22ad70aef31e50ac1f12dfc4d53f9c6a5
-    .agents/skills/fusion-help-docs/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-help-docs/SKILL.md: sha256:7855d4f8176f0b3974d322aec556362d2c26d45ce62df947e29434e4f6d83476
     .agents/skills/fusion-help-docs/assets/article-template.md.hbs: sha256:9686ca5a5c883ee88aba9603920658090793d325512cda74785cc32feedb0848
     .agents/skills/fusion-help-docs/assets/capture-story-helper.ts: sha256:2f20b5d73dea4cea0a8a7a37a51cba3ac2592d86e21d4924123f72d767475c9f
@@ -967,11 +857,7 @@ dependencies:
   content_hash: sha256:a4e1040743278dfc0168e4edab46e5b66f19a245f2deff6d51ca209eed3b0a29
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:59+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-help-integration
   host: github.com
@@ -984,7 +870,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-help-integration
   - .agents/skills/fusion-help-integration/CHANGELOG.md
-  - .agents/skills/fusion-help-integration/LICENSE
   - .agents/skills/fusion-help-integration/SKILL.md
   - .agents/skills/fusion-help-integration/assets/follow-up-questions.md
   - .agents/skills/fusion-help-integration/references/page-wiring.md
@@ -992,7 +877,6 @@ dependencies:
   - .agents/skills/fusion-help-integration/references/wiring-pattern.md
   deployed_file_hashes:
     .agents/skills/fusion-help-integration/CHANGELOG.md: sha256:e5c7d9ed427bb83d4b4f659cfc626c832a4c7099581cbae7ffa283f85de647c9
-    .agents/skills/fusion-help-integration/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-help-integration/SKILL.md: sha256:9574294a6b154ba86806c51fceb4a6505d847361f894737611e17de5509b87ab
     .agents/skills/fusion-help-integration/assets/follow-up-questions.md: sha256:34351088a034661f311e719a899eb10e83eff5935bcf8ec0d17f0d108f2dde55
     .agents/skills/fusion-help-integration/references/page-wiring.md: sha256:c06919f75706ce214430db4a3519d08c62f711e50affb9cfba060b95b9f29b30
@@ -1001,11 +885,7 @@ dependencies:
   content_hash: sha256:4a3c03e92de349cb78949e1969b38c32b7384ba7543d2e1842d023e76a4bfc13
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:32:59+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-infra-cli
   host: github.com
@@ -1018,7 +898,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-infra-cli
   - .agents/skills/fusion-infra-cli/CHANGELOG.md
-  - .agents/skills/fusion-infra-cli/LICENSE
   - .agents/skills/fusion-infra-cli/SKILL.md
   - .agents/skills/fusion-infra-cli/references/db-config-schema.md
   - .agents/skills/fusion-infra-cli/references/pipelines.md
@@ -1028,7 +907,6 @@ dependencies:
   - .agents/skills/fusion-infra-cli/references/troubleshooting.md
   deployed_file_hashes:
     .agents/skills/fusion-infra-cli/CHANGELOG.md: sha256:cdd786fa3342e8b5f93cc2e6507afc4729873cd170c7175c5c58d87ceb07d506
-    .agents/skills/fusion-infra-cli/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-infra-cli/SKILL.md: sha256:22c1329af9d14e26e60c5e1aa894ea398c2fbaebf36930dc2da620105045d281
     .agents/skills/fusion-infra-cli/references/db-config-schema.md: sha256:2f84f525ad9c631339a395168ed3d8bd8360f651c1f23ac5e1c2dcb1192e7421
     .agents/skills/fusion-infra-cli/references/pipelines.md: sha256:a7de7f207443a46218370c1c54c46cf53824f61bff945e0ba892fea9e8187942
@@ -1039,11 +917,7 @@ dependencies:
   content_hash: sha256:d66929568858470a10e2846a07358ccef9cc6382462b89e38d005e1e665e0ffe
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:00+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-issue-authoring
   host: github.com
@@ -1056,7 +930,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-issue-authoring
   - .agents/skills/fusion-issue-authoring/CHANGELOG.md
-  - .agents/skills/fusion-issue-authoring/LICENSE
   - .agents/skills/fusion-issue-authoring/SKILL.md
   - .agents/skills/fusion-issue-authoring/agents/bug.agent.md
   - .agents/skills/fusion-issue-authoring/agents/devils-advocate.agent.md
@@ -1097,7 +970,6 @@ dependencies:
   - .agents/skills/fusion-issue-authoring/references/rate-limits.md
   deployed_file_hashes:
     .agents/skills/fusion-issue-authoring/CHANGELOG.md: sha256:195032e03563af6dc20c74ea8865677a4c52182794a333fe3dea238c2cc2b5b7
-    .agents/skills/fusion-issue-authoring/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-issue-authoring/SKILL.md: sha256:3d41e5c004af13095bf3d364bb8cdbe032e87efaa4f488d8b74c4c6901451524
     .agents/skills/fusion-issue-authoring/agents/bug.agent.md: sha256:392d60c7ab602ca78a76211278cfe4804ae7f62d17180aabc2aa1aff1e67747d
     .agents/skills/fusion-issue-authoring/agents/devils-advocate.agent.md: sha256:645adbb68cb2bf53e542f4ead09fc92f443201d2a9b84107e2dff3b4dc49367f
@@ -1139,11 +1011,7 @@ dependencies:
   content_hash: sha256:9503fe1e493d6fd98f1fc2650196978ea4df760d65510988538c0b57223ea286
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:00+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-roles-cli
   host: github.com
@@ -1156,7 +1024,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-roles-cli
   - .agents/skills/fusion-roles-cli/CHANGELOG.md
-  - .agents/skills/fusion-roles-cli/LICENSE
   - .agents/skills/fusion-roles-cli/SKILL.md
   - .agents/skills/fusion-roles-cli/references/command-reference.md
   - .agents/skills/fusion-roles-cli/references/concepts.md
@@ -1166,7 +1033,6 @@ dependencies:
   - .agents/skills/fusion-roles-cli/references/setup.md
   deployed_file_hashes:
     .agents/skills/fusion-roles-cli/CHANGELOG.md: sha256:4e49a6ea870b9fa85aca0404da1f72a5aeccb9eb77f1bfa4ea4fc59e5df128f7
-    .agents/skills/fusion-roles-cli/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-roles-cli/SKILL.md: sha256:81c9c92528faa5b08cac7969be7cb4095042b11fd9be004f7524156bb781934d
     .agents/skills/fusion-roles-cli/references/command-reference.md: sha256:6a1cacc71ea6b01e71c4ef1eb5e61f9b9849242701392d638c2d1d6208d7b9dc
     .agents/skills/fusion-roles-cli/references/concepts.md: sha256:f3c37d5b5154dc2d16c1d83fc96f6cb9165aef432dc445e5c7cf3ba274a0cc6e
@@ -1177,11 +1043,7 @@ dependencies:
   content_hash: sha256:4913656e1654b770a4f2a6ee5edc7408a3920365c8f76fbf68db17a48c00291a
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:01+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-rules
   host: github.com
@@ -1194,7 +1056,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-rules
   - .agents/skills/fusion-rules/CHANGELOG.md
-  - .agents/skills/fusion-rules/LICENSE
   - .agents/skills/fusion-rules/SKILL.md
   - .agents/skills/fusion-rules/agents/claude-code.agent.md
   - .agents/skills/fusion-rules/agents/copilot.agent.md
@@ -1210,7 +1071,6 @@ dependencies:
   - .agents/skills/fusion-rules/references/workflow.md
   deployed_file_hashes:
     .agents/skills/fusion-rules/CHANGELOG.md: sha256:ead80c907d381bc4a2cb514d0a55bce5cbdae59e1702fdf323eee685bd2f6b26
-    .agents/skills/fusion-rules/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-rules/SKILL.md: sha256:aaee7b39867d4dd62ed115449897144445b9b85b2d8666b43bdcd8d2d4bb27f2
     .agents/skills/fusion-rules/agents/claude-code.agent.md: sha256:7658d9ef3cfd4f5acfada74fe0ca437f1a39d8e3179a590ddf48deba24f0e89a
     .agents/skills/fusion-rules/agents/copilot.agent.md: sha256:de633fc0da7f81e66652f8bce28fd3ebfc9abfdf52ff36139745f4d8f0ba5de7
@@ -1227,11 +1087,7 @@ dependencies:
   content_hash: sha256:bd4bd70e46515aae738549e7301993319a79617af924a5e174b5e7bfa2d5f33b
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:01+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-skill-authoring
   host: github.com
@@ -1244,7 +1100,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-skill-authoring
   - .agents/skills/fusion-skill-authoring/CHANGELOG.md
-  - .agents/skills/fusion-skill-authoring/LICENSE
   - .agents/skills/fusion-skill-authoring/SKILL.md
   - .agents/skills/fusion-skill-authoring/agents/devils-advocate.md
   - .agents/skills/fusion-skill-authoring/agents/reviewer.md
@@ -1260,7 +1115,6 @@ dependencies:
   - .agents/skills/fusion-skill-authoring/references/validation-signals.md
   deployed_file_hashes:
     .agents/skills/fusion-skill-authoring/CHANGELOG.md: sha256:7b6cefb2c41223602a27cc487e2e529f1eef76f764b953bb437fadd806be5d97
-    .agents/skills/fusion-skill-authoring/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-skill-authoring/SKILL.md: sha256:f550d3326785d2aa9cada71191afccdf2460400421fa4a1e714f6d2219d4635f
     .agents/skills/fusion-skill-authoring/agents/devils-advocate.md: sha256:a8eed967a88bce3f7c904aea2c6634688def06f27f2480d79c9ef4d780b6e823
     .agents/skills/fusion-skill-authoring/agents/reviewer.md: sha256:bad6c72ac028e4728e0b3240326cb3f4fd4b535106e0d0e1b6b365e3485a13db
@@ -1277,11 +1131,7 @@ dependencies:
   content_hash: sha256:20bf39456c8211cbbe602638eddc309544955f847bd26f629faff56d246fa9e8
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:01+00:00'
 - repo_url: equinor/fusion-skills
   name: fusion-skills
   host: github.com
@@ -1294,7 +1144,6 @@ dependencies:
   deployed_files:
   - .agents/skills/fusion-skills
   - .agents/skills/fusion-skills/CHANGELOG.md
-  - .agents/skills/fusion-skills/LICENSE
   - .agents/skills/fusion-skills/SKILL.md
   - .agents/skills/fusion-skills/agents/author.agent.md
   - .agents/skills/fusion-skills/agents/discovery.agent.md
@@ -1315,7 +1164,6 @@ dependencies:
   - .agents/skills/fusion-skills/references/skill-catalog.md
   deployed_file_hashes:
     .agents/skills/fusion-skills/CHANGELOG.md: sha256:2f5278e3babd11f70492d837bd275657205ce404b24e1400bb9a0dda41b1e9f9
-    .agents/skills/fusion-skills/LICENSE: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
     .agents/skills/fusion-skills/SKILL.md: sha256:f426393f924d2197af48baf6ebf166efd2d74e5eda2523f84c4ec90dfe67941f
     .agents/skills/fusion-skills/agents/author.agent.md: sha256:f7fdb976d0a08f2bf0c886917159f5ce92b5952cd169ed69bb83d47d67edd5af
     .agents/skills/fusion-skills/agents/discovery.agent.md: sha256:fad752a67c538e1324c071be4dea6f5d0220b3745640aa529e23006539207307
@@ -1337,11 +1185,7 @@ dependencies:
   content_hash: sha256:1e4aeecb406974cdde5ab8d468e2936afddc546597e578d4814995005191bcb6
   constraint: ^1.9.0
   resolved_tag: v1.23.0
-  resolved_at: '2026-12-01T05:35:37+00:00'
-  carried_licenses:
-  - path: LICENSE
-    source: LICENSE
-    hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
+  resolved_at: '2026-12-10T08:33:01+00:00'
 deployments:
 - kind: project-relative
   target: copilot
@@ -1361,15 +1205,6 @@ deployments:
   - equinor/fusion-skills/skills/.system/equinor-design-system
   active_owner: equinor/fusion-skills/skills/.system/equinor-design-system
   content_hash: sha256:fc42f83c30478a99569fce5c90b994d6d529dd943d9a95a0f65524b35509547c
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/equinor-design-system/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.system/equinor-design-system
-  active_owner: equinor/fusion-skills/skills/.system/equinor-design-system
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/equinor-design-system/SKILL.md
@@ -1460,15 +1295,6 @@ deployments:
   - equinor/fusion-skills/skills/.system/fusion-code-conventions
   active_owner: equinor/fusion-skills/skills/.system/fusion-code-conventions
   content_hash: sha256:a5c6ef03b3859dbf8756457f9332623d857ca74fec3c86789b227b73b4f956c7
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-code-conventions/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.system/fusion-code-conventions
-  active_owner: equinor/fusion-skills/skills/.system/fusion-code-conventions
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-code-conventions/SKILL.md
@@ -1622,15 +1448,6 @@ deployments:
   - equinor/fusion-skills/skills/.experimental/fusion-core-services
   active_owner: equinor/fusion-skills/skills/.experimental/fusion-core-services
   content_hash: sha256:fec46c2d6f6c48c297e190ad869c3e0e0213751548e008b9c26fabdaf8d35750
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-core-services/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-core-services
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-core-services
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-core-services/SKILL.md
@@ -2011,15 +1828,6 @@ deployments:
   content_hash: sha256:97ea1a88db0be7c0a345e9ee46c7d51dc7ebd99a603777c2a8340c526af82861
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-dependency-review/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-dependency-review
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-dependency-review
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-dependency-review/SKILL.md
   runtime: null
   scope: project
@@ -2227,15 +2035,6 @@ deployments:
   content_hash: sha256:a3fea85878f8bb5806cd1ad1fe31e53a456986486f5fb72e3bbc532f8997b2a1
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-design/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-design
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-design
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-design/SKILL.md
   runtime: null
   scope: project
@@ -2378,15 +2177,6 @@ deployments:
   - equinor/fusion-skills/skills/fusion-developer-app
   active_owner: equinor/fusion-skills/skills/fusion-developer-app
   content_hash: sha256:6891437060a620f21376afa4565497a16c83cf3c0d6e6b2e5544f3073abc4405
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-developer-app/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-developer-app
-  active_owner: equinor/fusion-skills/skills/fusion-developer-app
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-developer-app/SKILL.md
@@ -2722,15 +2512,6 @@ deployments:
   content_hash: sha256:0c0cb6d334eed7083c03de6f3cfb26c0f46d19aab21b0354c873298517057dae
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-developer-portal/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-developer-portal
-  active_owner: equinor/fusion-skills/skills/fusion-developer-portal
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-developer-portal/SKILL.md
   runtime: null
   scope: project
@@ -2812,15 +2593,6 @@ deployments:
   content_hash: sha256:73577a0f1c8619044708e662c583f62d4556d294d07585074e3ebafefebe7bc5
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-devtools/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-devtools
-  active_owner: equinor/fusion-skills/skills/fusion-devtools
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-devtools/SECURITY.md
   runtime: null
   scope: project
@@ -2900,15 +2672,6 @@ deployments:
   - equinor/fusion-skills/skills/.experimental/fusion-framework-testing
   active_owner: equinor/fusion-skills/skills/.experimental/fusion-framework-testing
   content_hash: sha256:b7ee103935a5881947fe3992fc17b20eb871feacdf24bab81c70670554f0e354
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-framework-testing/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-framework-testing
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-framework-testing
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-framework-testing/SKILL.md
@@ -3008,15 +2771,6 @@ deployments:
   - equinor/fusion-skills/skills/.experimental/fusion-github-review-resolution
   active_owner: equinor/fusion-skills/skills/.experimental/fusion-github-review-resolution
   content_hash: sha256:f7f62c87b7e9e5b1f22b51ac967e91e5cfb0fc7afba03a2fc196742d0635892a
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-github-review-resolution/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-github-review-resolution
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-github-review-resolution
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-github-review-resolution/SKILL.md
@@ -3217,15 +2971,6 @@ deployments:
   content_hash: sha256:5bb31bfab9834d8bf6bfda5131ab969f2ece73bc6ca5594312c5c296fee3bd84
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-help-api/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-help-api
-  active_owner: equinor/fusion-skills/skills/fusion-help-api
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-help-api/SKILL.md
   runtime: null
   scope: project
@@ -3305,15 +3050,6 @@ deployments:
   - equinor/fusion-skills/skills/fusion-help-docs
   active_owner: equinor/fusion-skills/skills/fusion-help-docs
   content_hash: sha256:2f49c5aeed3ff7456062c3264cba3fd22ad70aef31e50ac1f12dfc4d53f9c6a5
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-help-docs/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-help-docs
-  active_owner: equinor/fusion-skills/skills/fusion-help-docs
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-help-docs/SKILL.md
@@ -3442,15 +3178,6 @@ deployments:
   content_hash: sha256:e5c7d9ed427bb83d4b4f659cfc626c832a4c7099581cbae7ffa283f85de647c9
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-help-integration/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-help-integration
-  active_owner: equinor/fusion-skills/skills/fusion-help-integration
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-help-integration/SKILL.md
   runtime: null
   scope: project
@@ -3512,15 +3239,6 @@ deployments:
   - equinor/fusion-skills/skills/fusion-infra-cli
   active_owner: equinor/fusion-skills/skills/fusion-infra-cli
   content_hash: sha256:cdd786fa3342e8b5f93cc2e6507afc4729873cd170c7175c5c58d87ceb07d506
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-infra-cli/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-infra-cli
-  active_owner: equinor/fusion-skills/skills/fusion-infra-cli
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-infra-cli/SKILL.md
@@ -3602,15 +3320,6 @@ deployments:
   - equinor/fusion-skills/skills/fusion-issue-authoring
   active_owner: equinor/fusion-skills/skills/fusion-issue-authoring
   content_hash: sha256:195032e03563af6dc20c74ea8865677a4c52182794a333fe3dea238c2cc2b5b7
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-issue-authoring/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-issue-authoring
-  active_owner: equinor/fusion-skills/skills/fusion-issue-authoring
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-issue-authoring/SKILL.md
@@ -3973,15 +3682,6 @@ deployments:
   content_hash: sha256:75e96c8d780e4d09fa145e8b27eb5203d11ef465d6807fafdc91d3c6c5becce1
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-issue-solving/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-issue-solving
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-issue-solving
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-issue-solving/SKILL.md
   runtime: null
   scope: project
@@ -4034,15 +3734,6 @@ deployments:
   - equinor/fusion-skills/skills/.experimental/fusion-issue-task-planning
   active_owner: equinor/fusion-skills/skills/.experimental/fusion-issue-task-planning
   content_hash: sha256:77ee12a55452baa2f9ff8a946f30d5e020b474077d7d559621d5067df5af90b9
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-issue-task-planning/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-issue-task-planning
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-issue-task-planning
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-issue-task-planning/SKILL.md
@@ -4171,15 +3862,6 @@ deployments:
   content_hash: sha256:998567ea3e1d7f28ed7f6a0e2648e44a290386fe16ec9d8be844214f90649544
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-mcp/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-mcp
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-mcp
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-mcp/SKILL.md
   runtime: null
   scope: project
@@ -4286,15 +3968,6 @@ deployments:
   - equinor/fusion-skills/skills/.experimental/fusion-package-scribe
   active_owner: equinor/fusion-skills/skills/.experimental/fusion-package-scribe
   content_hash: sha256:62cd1119a75627f5c8e0c822284e21d74f6eca99589422a81365882d1b756d44
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-package-scribe/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-package-scribe
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-package-scribe
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-package-scribe/SKILL.md
@@ -4405,15 +4078,6 @@ deployments:
   content_hash: sha256:01c1b1d7898b71978247edb72f45a7256c5206ab8680a5e502d596d9e16c95ac
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-pm-mcp/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.experimental/fusion-pm-mcp
-  active_owner: equinor/fusion-skills/skills/.experimental/fusion-pm-mcp
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-pm-mcp/SKILL.md
   runtime: null
   scope: project
@@ -4511,15 +4175,6 @@ deployments:
   - equinor/fusion-skills/skills/.system/fusion-research
   active_owner: equinor/fusion-skills/skills/.system/fusion-research
   content_hash: sha256:d3d05843fc61d070f301dbd37f240b8f3b28e53b74c3b5c53199e5d4943fa8ee
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-research/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/.system/fusion-research
-  active_owner: equinor/fusion-skills/skills/.system/fusion-research
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-research/SKILL.md
@@ -4684,15 +4339,6 @@ deployments:
   content_hash: sha256:4e49a6ea870b9fa85aca0404da1f72a5aeccb9eb77f1bfa4ea4fc59e5df128f7
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-roles-cli/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-roles-cli
-  active_owner: equinor/fusion-skills/skills/fusion-roles-cli
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-roles-cli/SKILL.md
   runtime: null
   scope: project
@@ -4772,15 +4418,6 @@ deployments:
   - equinor/fusion-skills/skills/fusion-rules
   active_owner: equinor/fusion-skills/skills/fusion-rules
   content_hash: sha256:ead80c907d381bc4a2cb514d0a55bce5cbdae59e1702fdf323eee685bd2f6b26
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-rules/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-rules
-  active_owner: equinor/fusion-skills/skills/fusion-rules
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-rules/SKILL.md
@@ -4918,15 +4555,6 @@ deployments:
   content_hash: sha256:7b6cefb2c41223602a27cc487e2e529f1eef76f764b953bb437fadd806be5d97
 - kind: project-relative
   target: copilot
-  value: .agents/skills/fusion-skill-authoring/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-skill-authoring
-  active_owner: equinor/fusion-skills/skills/fusion-skill-authoring
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
-- kind: project-relative
-  target: copilot
   value: .agents/skills/fusion-skill-authoring/SKILL.md
   runtime: null
   scope: project
@@ -5060,15 +4688,6 @@ deployments:
   - equinor/fusion-skills/skills/fusion-skills
   active_owner: equinor/fusion-skills/skills/fusion-skills
   content_hash: sha256:2f5278e3babd11f70492d837bd275657205ce404b24e1400bb9a0dda41b1e9f9
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion-skills/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion-skills
-  active_owner: equinor/fusion-skills/skills/fusion-skills
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion-skills/SKILL.md
@@ -5240,15 +4859,6 @@ deployments:
   - equinor/fusion-skills/skills/fusion
   active_owner: equinor/fusion-skills/skills/fusion
   content_hash: sha256:997112d13d507fd3eaf2299aa75dfde956c2eb1fda4b951634425d41efc2fa10
-- kind: project-relative
-  target: copilot
-  value: .agents/skills/fusion/LICENSE
-  runtime: null
-  scope: project
-  owners:
-  - equinor/fusion-skills/skills/fusion
-  active_owner: equinor/fusion-skills/skills/fusion
-  content_hash: sha256:409cb313f76a0aef6ff2593da5b3304bd93be1040ef69c6b043966155f023f42
 - kind: project-relative
   target: copilot
   value: .agents/skills/fusion/SKILL.md
