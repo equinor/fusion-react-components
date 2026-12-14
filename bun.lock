@@ -36,7 +36,7 @@
       "devDependencies": {
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-tokens": "^2.3.2",
-        "@equinor/fusion-framework-react-ag-grid": "^37.1.6",
+        "@equinor/fusion-framework-react-ag-grid": "^38.0.0",
         "@types/react": "^19.3.3",
         "react": "^19.3.1",
         "styled-components": "^6.7.0",
@@ -57,7 +57,7 @@
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-icons": "^1.7.0",
         "@equinor/eds-tokens": "^2.3.2",
-        "@equinor/fusion-framework-react-ag-grid": "^37.1.6",
+        "@equinor/fusion-framework-react-ag-grid": "^38.0.0",
         "@types/react": "^19.3.3",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -442,7 +442,7 @@
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-icons": "^1.7.0",
         "@equinor/eds-tokens": "^2.3.2",
-        "@equinor/fusion-framework-react-ag-grid": "^37.1.6",
+        "@equinor/fusion-framework-react-ag-grid": "^38.0.0",
         "@equinor/fusion-react-ag-grid-person-cell": "workspace:*",
         "@equinor/fusion-react-ag-grid-utils": "workspace:*",
         "@equinor/fusion-react-components": "workspace:*",
@@ -829,9 +829,9 @@
 
     "@equinor/fusion-framework-module": ["@equinor/fusion-framework-module@6.2.0", "", { "dependencies": { "rxjs": "^7.8.1", "semver": "^7.7.4" }, "peerDependencies": { "@types/semver": "^7.0.0" }, "optionalPeers": ["@types/semver"] }, "sha512-miPmWD5gKkL1LbTqEiMj3QrtFWOarqN3iyCtwqjH/f/G2kXkCalbEl5JQ7J+F2F3Sm7fhstJjtMrd7sjCY+VdQ=="],
 
-    "@equinor/fusion-framework-module-ag-grid": ["@equinor/fusion-framework-module-ag-grid@37.2.1", "", { "peerDependencies": { "@equinor/eds-tokens": "^2.0.0", "@equinor/fusion-framework-module": "^6.2.1", "@equinor/fusion-framework-module-telemetry": "^8.0.1", "ag-charts-enterprise": "*", "ag-grid-community": ">=36.0.0", "ag-grid-enterprise": ">=36.0.0" }, "optionalPeers": ["@equinor/fusion-framework-module-telemetry", "ag-charts-enterprise"] }, "sha512-lyJsAos5gF4OWM2rwyW3ZnxvVy95mQMTrclAmFFZ7pXFq4yTqRCV5c/KaWg+48ZVE9gd+2SG9zsRn6m+SNK7YQ=="],
+    "@equinor/fusion-framework-module-ag-grid": ["@equinor/fusion-framework-module-ag-grid@38.0.0", "", { "peerDependencies": { "@equinor/fusion-framework-module": "^6.2.1", "@equinor/fusion-framework-module-telemetry": "^8.0.1", "ag-charts-enterprise": "*", "ag-grid-community": ">=36.0.0", "ag-grid-enterprise": ">=36.0.0" }, "optionalPeers": ["@equinor/fusion-framework-module-telemetry", "ag-charts-enterprise"] }, "sha512-hsoo/YbvkZV3rMrtKdAjlPHlAn+gH7D52Fkyw8KHwWJHI3oUkNpxDEZYTHiblDQ7ACghLG3lrQC8tTjYZGSvfg=="],
 
-    "@equinor/fusion-framework-react-ag-grid": ["@equinor/fusion-framework-react-ag-grid@37.1.6", "", { "dependencies": { "@equinor/fusion-framework-module-ag-grid": "37.2.1", "ag-grid-community": "~36.2.0", "ag-grid-enterprise": "~36.2.0", "ag-grid-react": "~36.2.0" }, "peerDependencies": { "@equinor/fusion-framework-react-module": "^4.0.8", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" } }, "sha512-gDZEeam3P+w78JGMBgJ904Plwf6K9UR4eHDsK9CVcG/HyiH8RbtdxOyX3Ri2SySMyw64UC/Aecd5mOSFrTa1ig=="],
+    "@equinor/fusion-framework-react-ag-grid": ["@equinor/fusion-framework-react-ag-grid@38.0.0", "", { "dependencies": { "@equinor/fusion-framework-module-ag-grid": "38.0.0", "ag-grid-community": "~36.3.0", "ag-grid-enterprise": "~36.3.0", "ag-grid-react": "~36.3.0" }, "peerDependencies": { "@equinor/fusion-framework-react-module": "^4.0.8", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" } }, "sha512-fE6Ewz4Ekfz2kjYeoCx4l9EL11QCJ2ddygaWZVyZQKc/td9BBydhEoxCC3EF7eevXIIsAbVCCQnhTlCQKspnBg=="],
 
     "@equinor/fusion-framework-react-module": ["@equinor/fusion-framework-react-module@4.0.7", "", { "dependencies": { "@equinor/fusion-framework-module": "^6.2.0" }, "peerDependencies": { "@types/react": "^18.0.0 || ^19.0.0", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react", "react-dom"] }, "sha512-8q5HjEuuxtC7Np07soASlquKH9agdQnt0RjaxMFquSU8tpvcZdDnpRojTEmM3gyEIRXopoxUru2ulh68yzbr2A=="],
 
@@ -1547,23 +1547,23 @@
 
     "acorn": ["acorn@8.18.0", "", { "bin": { "acorn": "bin/acorn" } }, "sha512-lGq+9yr1/GuAWaVYIHRjvvySG5/4VfKIvC8EWxStPdcDh/Ka7FG3twP6v4d5BkravUilhIAsG4Qj83t02LWUPQ=="],
 
-    "ag-charts-community": ["ag-charts-community@14.2.0", "", { "dependencies": { "ag-charts-core": "14.2.0", "ag-charts-locale": "14.2.0", "ag-charts-types": "14.2.0" } }, "sha512-AQ9u5jJGjCGWY19XMehZFhC5db6e9J5DGCurSGjm1h9MUkfTQfj9KMDHLhTQqdNhVvTXI7J4OB8ZNbWMh3TJug=="],
+    "ag-charts-community": ["ag-charts-community@14.3.0", "", { "dependencies": { "ag-charts-core": "14.3.0", "ag-charts-locale": "14.3.0", "ag-charts-types": "14.3.0" } }, "sha512-rrvL9hSEFOJ9Y3vKrChlekX4c4wV/zevNGdtufuSIgyDAEh6v8SVRz9DuUdZKhjo8xEXGEfdhbUNmjMHzyYFMQ=="],
 
-    "ag-charts-core": ["ag-charts-core@14.2.0", "", { "dependencies": { "ag-charts-types": "14.2.0" } }, "sha512-te4u0sFYMNuzfZMU/uh3nVEctIFpsAfLFBJIJtlMqBKI8otYdB3y4M5Ax8KAAg888X6G1lDaBW8FoNGzX3caSg=="],
+    "ag-charts-core": ["ag-charts-core@14.3.0", "", { "dependencies": { "ag-charts-types": "14.3.0" } }, "sha512-8RRcQlIplanR55Y+9x1Mg991zKpY/Wd+v5VyLEgpo7/ZM+1EwfqNf2vur0uj/QqTOUAbA5zJFTqArhOpOLMfKw=="],
 
-    "ag-charts-enterprise": ["ag-charts-enterprise@14.2.0", "", { "dependencies": { "ag-charts-community": "14.2.0", "ag-charts-core": "14.2.0" } }, "sha512-Qw/TICVK1lGfiz5L4QPgzTD2bffWfRWMydvnlH/fbWUUz7E9noE/bERD+E65nRKmzH+++i7hSvQDGEob13SRPA=="],
+    "ag-charts-enterprise": ["ag-charts-enterprise@14.3.0", "", { "dependencies": { "ag-charts-community": "14.3.0", "ag-charts-core": "14.3.0" } }, "sha512-wpNwV4rQ27A+CbIXOAwYaCvjT7Hp/FYb+jy3R+SLfP1xuPISjw2kD7rNnHHwfWDn5dqrWNz7bemochlbJ72Q2A=="],
 
-    "ag-charts-locale": ["ag-charts-locale@14.2.0", "", {}, "sha512-zoG9yxh193FKc7jvx9FFp8oWUTcYIzHJLNmq1+54KCIe0us9Ay5odkp31y7WJX5gDtty8hKq+uyOEBPXtE9GHw=="],
+    "ag-charts-locale": ["ag-charts-locale@14.3.0", "", {}, "sha512-GnvnGooJyMjAVw3UxtzADsCi2aJQ9p+GsidmHC5KQcEvQCWEatzJ7Y1HFqpv05koM49caILtq1MLr7rYayzilQ=="],
 
-    "ag-charts-types": ["ag-charts-types@14.2.0", "", {}, "sha512-4pDV6/4zbzPN7t607Gr1o6DO9RhmPafQGr+hIpTJBaerbaMoC+WOO3v/wkxFbvCNrHKOexEKSfNTH7PaAR4UzA=="],
+    "ag-charts-types": ["ag-charts-types@14.3.0", "", {}, "sha512-6VtzUYBKN5mFY24/Eye3RUn1AAq7s+/B4hEu83ZOK/Pjqx26tHq2MoxiXlBE8F7oQO0VpjV5rZZaw6wxSpMNJg=="],
 
-    "ag-grid-community": ["ag-grid-community@36.2.0", "", { "dependencies": { "ag-charts-types": "14.2.0", "ag-stack": "36.2.0" } }, "sha512-tK0Toj7t0fV/OMLPnDc0xlYKAqDbnCT3iJodYSn2TJ541caU8jPdYwWhMdW+AP2+pUNwFiJVgc04eJNfvBPsWw=="],
+    "ag-grid-community": ["ag-grid-community@36.3.0", "", { "dependencies": { "ag-charts-types": "14.3.0", "ag-stack": "36.3.0" } }, "sha512-0JRaIwE82TuOcx+upA3OnTyhDAIUDqrMxLoBib6yVON0SyfICdpOnwD4QdiT0A1lgrC8SkzLBFRst73bTREF6Q=="],
 
-    "ag-grid-enterprise": ["ag-grid-enterprise@36.2.0", "", { "dependencies": { "ag-grid-community": "36.2.0", "ag-stack": "36.2.0" }, "optionalDependencies": { "ag-charts-community": "14.2.0", "ag-charts-enterprise": "14.2.0" } }, "sha512-xwc8yVqjSaJPb0sPzFeLoidtF+cGBMyqXQHmkRzuBj1o44cibCoTP3ICshhc5upfc+ewhSYknBC8KPxcB+d0Ag=="],
+    "ag-grid-enterprise": ["ag-grid-enterprise@36.3.0", "", { "dependencies": { "ag-grid-community": "36.3.0", "ag-stack": "36.3.0" }, "optionalDependencies": { "ag-charts-community": "14.3.0", "ag-charts-enterprise": "14.3.0" } }, "sha512-VZ1t+3MeoSFDlwMvacJbNu+A6b2gSceiaKh44c//DB4mZAMvKxsZAFCw4/51TAw/MkW5FKeVIwpUreHEemkf4g=="],
 
-    "ag-grid-react": ["ag-grid-react@36.2.0", "", { "dependencies": { "ag-grid-community": "36.2.0", "prop-types": "^15.8.1" }, "peerDependencies": { "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-7dsaR4Ga8/bJAOov7XJqxsDc1JAjUU5Bmh9+s4U9+/TKIdSsaVo53SuZb2yEFSB1elv3eh6aZP8a1fqGZehXwA=="],
+    "ag-grid-react": ["ag-grid-react@36.3.0", "", { "dependencies": { "ag-grid-community": "36.3.0", "prop-types": "^15.8.1" }, "peerDependencies": { "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-Ttpb5J7b3oun8AdzTrLnXd5iMyh/G3R1esdG3nXnrfPC4kzFsM3sD0/h/wATE3dw7MH1oEKERa7xvQ+8QLuk1A=="],
 
-    "ag-stack": ["ag-stack@36.2.0", "", {}, "sha512-f3XT2htFs9dUPcHni2z9ak69QNta5ODEpooHuuNvbjN98JkokpEqRQ9YLQHQJFdCcgi9Ybs/j3zkkvmNRamIPg=="],
+    "ag-stack": ["ag-stack@36.3.0", "", {}, "sha512-KbX/b6cM0GIJ4cz6W3jk8YoDG/XpqOC4WurYl8CDuQtER2d4rihjPI4tOLN4LqS0yfVspZ31ED1273kfG+6m0w=="],
 
     "ajv": ["ajv@8.20.0", "", { "dependencies": { "fast-deep-equal": "^3.1.3", "fast-uri": "^3.0.1", "json-schema-traverse": "^1.0.0", "require-from-string": "^2.0.2" } }, "sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA=="],
 
@@ -2409,6 +2409,8 @@
 
     "@equinor/fusion/uuid": ["uuid@8.3.2", "", { "bin": { "uuid": "dist/bin/uuid" } }, "sha512-+NYs2QeMWy+GWFOEm9xnn6HCDp0l7QBD7ml8zLUmJ+93Q5NF0NocErnwkTkXVFNiX3/fpC6afS8Dhb/gz7R7eg=="],
 
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid": ["@equinor/fusion-framework-react-ag-grid@37.1.6", "", { "dependencies": { "@equinor/fusion-framework-module-ag-grid": "37.2.1", "ag-grid-community": "~36.2.0", "ag-grid-enterprise": "~36.2.0", "ag-grid-react": "~36.2.0" }, "peerDependencies": { "@equinor/fusion-framework-react-module": "^4.0.8", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" } }, "sha512-gDZEeam3P+w78JGMBgJ904Plwf6K9UR4eHDsK9CVcG/HyiH8RbtdxOyX3Ri2SySMyw64UC/Aecd5mOSFrTa1ig=="],
+
     "@equinor/fusion-web-theme/@equinor/eds-tokens": ["@equinor/eds-tokens@0.9.2", "", {}, "sha512-pDIFei0vsfN3GN12NKWqxskAkYBQd6+Dzjga2liuY81LfnlJs5g9NblamU9WY5w5YdVE5Z8FNjsMKDLs2JIWcw=="],
 
     "@jridgewell/remapping/@jridgewell/gen-mapping": ["@jridgewell/gen-mapping@0.3.13", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.0", "@jridgewell/trace-mapping": "^0.3.24" } }, "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA=="],
@@ -2689,6 +2691,14 @@
 
     "@emotion/babel-plugin/@babel/helper-module-imports/@babel/types": ["@babel/types@7.29.7", "", { "dependencies": { "@babel/helper-string-parser": "^7.29.7", "@babel/helper-validator-identifier": "^7.29.7" } }, "sha512-4zBIxpPzowiZpusoFkyGVwakdRJUyuH5PxQ/PrqghfdFWWasvnCdPfQXHrenDai+gyLARulZjZowCOj6fjT4pA=="],
 
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/@equinor/fusion-framework-module-ag-grid": ["@equinor/fusion-framework-module-ag-grid@37.2.1", "", { "peerDependencies": { "@equinor/eds-tokens": "^2.0.0", "@equinor/fusion-framework-module": "^6.2.1", "@equinor/fusion-framework-module-telemetry": "^8.0.1", "ag-charts-enterprise": "*", "ag-grid-community": ">=36.0.0", "ag-grid-enterprise": ">=36.0.0" }, "optionalPeers": ["@equinor/fusion-framework-module-telemetry", "ag-charts-enterprise"] }, "sha512-lyJsAos5gF4OWM2rwyW3ZnxvVy95mQMTrclAmFFZ7pXFq4yTqRCV5c/KaWg+48ZVE9gd+2SG9zsRn6m+SNK7YQ=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-community": ["ag-grid-community@36.2.0", "", { "dependencies": { "ag-charts-types": "14.2.0", "ag-stack": "36.2.0" } }, "sha512-tK0Toj7t0fV/OMLPnDc0xlYKAqDbnCT3iJodYSn2TJ541caU8jPdYwWhMdW+AP2+pUNwFiJVgc04eJNfvBPsWw=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-enterprise": ["ag-grid-enterprise@36.2.0", "", { "dependencies": { "ag-grid-community": "36.2.0", "ag-stack": "36.2.0" }, "optionalDependencies": { "ag-charts-community": "14.2.0", "ag-charts-enterprise": "14.2.0" } }, "sha512-xwc8yVqjSaJPb0sPzFeLoidtF+cGBMyqXQHmkRzuBj1o44cibCoTP3ICshhc5upfc+ewhSYknBC8KPxcB+d0Ag=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-react": ["ag-grid-react@36.2.0", "", { "dependencies": { "ag-grid-community": "36.2.0", "prop-types": "^15.8.1" }, "peerDependencies": { "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0", "react-dom": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0" } }, "sha512-7dsaR4Ga8/bJAOov7XJqxsDc1JAjUU5Bmh9+s4U9+/TKIdSsaVo53SuZb2yEFSB1elv3eh6aZP8a1fqGZehXwA=="],
+
     "@jridgewell/remapping/@jridgewell/gen-mapping/@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.5.5", "", {}, "sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og=="],
 
     "@material/mwc-base/lit/@lit/reactive-element": ["@lit/reactive-element@1.6.3", "", { "dependencies": { "@lit-labs/ssr-dom-shim": "^1.0.0" } }, "sha512-QuTgnG52Poic7uM1AN5yJ09QMe0O28e10XzSvWDz02TJiiKee4stsiownEIadWm8nYzyDAyT+gKzUoZmiWQtsQ=="],
@@ -2899,6 +2909,16 @@
 
     "@emotion/babel-plugin/@babel/helper-module-imports/@babel/types/@babel/helper-validator-identifier": ["@babel/helper-validator-identifier@7.29.7", "", {}, "sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg=="],
 
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-community/ag-charts-types": ["ag-charts-types@14.2.0", "", {}, "sha512-4pDV6/4zbzPN7t607Gr1o6DO9RhmPafQGr+hIpTJBaerbaMoC+WOO3v/wkxFbvCNrHKOexEKSfNTH7PaAR4UzA=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-community/ag-stack": ["ag-stack@36.2.0", "", {}, "sha512-f3XT2htFs9dUPcHni2z9ak69QNta5ODEpooHuuNvbjN98JkokpEqRQ9YLQHQJFdCcgi9Ybs/j3zkkvmNRamIPg=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-enterprise/ag-charts-community": ["ag-charts-community@14.2.0", "", { "dependencies": { "ag-charts-core": "14.2.0", "ag-charts-locale": "14.2.0", "ag-charts-types": "14.2.0" } }, "sha512-AQ9u5jJGjCGWY19XMehZFhC5db6e9J5DGCurSGjm1h9MUkfTQfj9KMDHLhTQqdNhVvTXI7J4OB8ZNbWMh3TJug=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-enterprise/ag-charts-enterprise": ["ag-charts-enterprise@14.2.0", "", { "dependencies": { "ag-charts-community": "14.2.0", "ag-charts-core": "14.2.0" } }, "sha512-Qw/TICVK1lGfiz5L4QPgzTD2bffWfRWMydvnlH/fbWUUz7E9noE/bERD+E65nRKmzH+++i7hSvQDGEob13SRPA=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-enterprise/ag-stack": ["ag-stack@36.2.0", "", {}, "sha512-f3XT2htFs9dUPcHni2z9ak69QNta5ODEpooHuuNvbjN98JkokpEqRQ9YLQHQJFdCcgi9Ybs/j3zkkvmNRamIPg=="],
+
     "react-docgen/@babel/core/@babel/code-frame/@babel/helper-validator-identifier": ["@babel/helper-validator-identifier@7.29.7", "", {}, "sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg=="],
 
     "react-docgen/@babel/core/@babel/code-frame/js-tokens": ["js-tokens@4.0.0", "", {}, "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ=="],
@@ -2939,10 +2959,20 @@
 
     "@emotion/babel-plugin/@babel/helper-module-imports/@babel/traverse/@babel/generator/@jridgewell/gen-mapping": ["@jridgewell/gen-mapping@0.3.13", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.0", "@jridgewell/trace-mapping": "^0.3.24" } }, "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA=="],
 
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-enterprise/ag-charts-community/ag-charts-core": ["ag-charts-core@14.2.0", "", { "dependencies": { "ag-charts-types": "14.2.0" } }, "sha512-te4u0sFYMNuzfZMU/uh3nVEctIFpsAfLFBJIJtlMqBKI8otYdB3y4M5Ax8KAAg888X6G1lDaBW8FoNGzX3caSg=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-enterprise/ag-charts-community/ag-charts-locale": ["ag-charts-locale@14.2.0", "", {}, "sha512-zoG9yxh193FKc7jvx9FFp8oWUTcYIzHJLNmq1+54KCIe0us9Ay5odkp31y7WJX5gDtty8hKq+uyOEBPXtE9GHw=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-enterprise/ag-charts-community/ag-charts-types": ["ag-charts-types@14.2.0", "", {}, "sha512-4pDV6/4zbzPN7t607Gr1o6DO9RhmPafQGr+hIpTJBaerbaMoC+WOO3v/wkxFbvCNrHKOexEKSfNTH7PaAR4UzA=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-enterprise/ag-charts-enterprise/ag-charts-core": ["ag-charts-core@14.2.0", "", { "dependencies": { "ag-charts-types": "14.2.0" } }, "sha512-te4u0sFYMNuzfZMU/uh3nVEctIFpsAfLFBJIJtlMqBKI8otYdB3y4M5Ax8KAAg888X6G1lDaBW8FoNGzX3caSg=="],
+
     "react-docgen/@babel/core/@babel/generator/@jridgewell/gen-mapping/@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.5.5", "", {}, "sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og=="],
 
     "react-docgen/@babel/traverse/@babel/generator/@jridgewell/gen-mapping/@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.5.5", "", {}, "sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og=="],
 
     "@emotion/babel-plugin/@babel/helper-module-imports/@babel/traverse/@babel/generator/@jridgewell/gen-mapping/@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.5.5", "", {}, "sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og=="],
+
+    "@equinor/fusion-react-ag-grid-utils/@equinor/fusion-framework-react-ag-grid/ag-grid-enterprise/ag-charts-enterprise/ag-charts-core/ag-charts-types": ["ag-charts-types@14.2.0", "", {}, "sha512-4pDV6/4zbzPN7t607Gr1o6DO9RhmPafQGr+hIpTJBaerbaMoC+WOO3v/wkxFbvCNrHKOexEKSfNTH7PaAR4UzA=="],
   }
 }
