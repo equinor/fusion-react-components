@@ -174,5 +174,4 @@ export type StyleRulesCallback<
  * ```
  */
 export type Styles<Theme, Props extends Record<string, unknown>, ClassKey extends string = string> =
-  | StyleRules<Props, ClassKey>
-  | StyleRulesCallback<Theme, Props, ClassKey>;
+  StyleRules<Props, ClassKey> | StyleRulesCallback<Theme, Props, ClassKey>;
