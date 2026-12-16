@@ -1,7 +1,2 @@
 export type ErrorType =
-  | 'error'
-  | 'accessDenied'
-  | 'notFound'
-  | 'noData'
-  | 'failedDependency'
-  | 'throttle';
+  'error' | 'accessDenied' | 'notFound' | 'noData' | 'failedDependency' | 'throttle';
