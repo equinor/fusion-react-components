@@ -36,7 +36,7 @@
       "devDependencies": {
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-tokens": "^2.3.2",
-        "@equinor/fusion-framework-react-ag-grid": "^38.0.0",
+        "@equinor/fusion-framework-react-ag-grid": "^38.0.2",
         "@types/react": "^19.3.3",
         "react": "^19.3.1",
         "styled-components": "^6.7.0",
@@ -57,7 +57,7 @@
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-icons": "^1.7.0",
         "@equinor/eds-tokens": "^2.3.2",
-        "@equinor/fusion-framework-react-ag-grid": "^38.0.0",
+        "@equinor/fusion-framework-react-ag-grid": "^38.0.2",
         "@types/react": "^19.3.3",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -442,7 +442,7 @@
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-icons": "^1.7.0",
         "@equinor/eds-tokens": "^2.3.2",
-        "@equinor/fusion-framework-react-ag-grid": "^38.0.0",
+        "@equinor/fusion-framework-react-ag-grid": "^38.0.2",
         "@equinor/fusion-react-ag-grid-person-cell": "workspace:*",
         "@equinor/fusion-react-ag-grid-utils": "workspace:*",
         "@equinor/fusion-react-components": "workspace:*",
@@ -829,9 +829,9 @@
 
     "@equinor/fusion-framework-module": ["@equinor/fusion-framework-module@6.2.1", "", { "dependencies": { "rxjs": "^7.8.1", "semver": "^7.7.4" }, "peerDependencies": { "@types/semver": "^7.0.0" }, "optionalPeers": ["@types/semver"] }, "sha512-0l5a3LK/SwiYD7jyV+9fJvIENtWLADEcGiKve7qSW7agIy0mtB6+Utx2vuRZHirAqDpRvMdghhlYkN/dlrr+ng=="],
 
-    "@equinor/fusion-framework-module-ag-grid": ["@equinor/fusion-framework-module-ag-grid@38.0.0", "", { "peerDependencies": { "@equinor/fusion-framework-module": "^6.2.1", "@equinor/fusion-framework-module-telemetry": "^8.0.1", "ag-charts-enterprise": "*", "ag-grid-community": ">=36.0.0", "ag-grid-enterprise": ">=36.0.0" }, "optionalPeers": ["@equinor/fusion-framework-module-telemetry", "ag-charts-enterprise"] }, "sha512-hsoo/YbvkZV3rMrtKdAjlPHlAn+gH7D52Fkyw8KHwWJHI3oUkNpxDEZYTHiblDQ7ACghLG3lrQC8tTjYZGSvfg=="],
+    "@equinor/fusion-framework-module-ag-grid": ["@equinor/fusion-framework-module-ag-grid@38.0.1", "", { "peerDependencies": { "@equinor/fusion-framework-module": "^6.2.1", "@equinor/fusion-framework-module-telemetry": "^9.0.0", "ag-charts-enterprise": "*", "ag-grid-community": ">=36.0.0", "ag-grid-enterprise": ">=36.0.0" }, "optionalPeers": ["@equinor/fusion-framework-module-telemetry", "ag-charts-enterprise"] }, "sha512-X8G50ypyqaHo7ffdDPNeTJyj+OG1VKMyvWul24ONUb5f426x86DrKQ2pZzzauR8tOl7t0ennk1px5ddW1dT/9w=="],
 
-    "@equinor/fusion-framework-react-ag-grid": ["@equinor/fusion-framework-react-ag-grid@38.0.0", "", { "dependencies": { "@equinor/fusion-framework-module-ag-grid": "38.0.0", "ag-grid-community": "~36.3.0", "ag-grid-enterprise": "~36.3.0", "ag-grid-react": "~36.3.0" }, "peerDependencies": { "@equinor/fusion-framework-react-module": "^4.0.8", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" } }, "sha512-fE6Ewz4Ekfz2kjYeoCx4l9EL11QCJ2ddygaWZVyZQKc/td9BBydhEoxCC3EF7eevXIIsAbVCCQnhTlCQKspnBg=="],
+    "@equinor/fusion-framework-react-ag-grid": ["@equinor/fusion-framework-react-ag-grid@38.0.2", "", { "dependencies": { "@equinor/fusion-framework-module-ag-grid": "^38.0.1", "ag-grid-community": "~36.3.0", "ag-grid-enterprise": "~36.3.0", "ag-grid-react": "~36.3.0" }, "peerDependencies": { "@equinor/fusion-framework-react-module": "^4.0.8", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" } }, "sha512-wNyK1vVGSNo1R2J49sCnZBkHj3PG6M4emFxU+OKN5vQz6R+sCzD//kO/2SxjOdcSENcZtDVO98l7u3KE1SknyQ=="],
 
     "@equinor/fusion-framework-react-module": ["@equinor/fusion-framework-react-module@4.0.8", "", { "dependencies": { "@equinor/fusion-framework-module": "^6.2.1" }, "peerDependencies": { "@types/react": "^18.0.0 || ^19.0.0", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react", "react-dom"] }, "sha512-ArnggxJGchMiL9A5YpZlmK/AOBhypgyX5jLCOA+J3O2GqEYx/SuzQ2SSTi9iAZfm2oA5sKpYMyGhQB1C8uLl9w=="],
 
