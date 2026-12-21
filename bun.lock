@@ -145,7 +145,7 @@
       "devDependencies": {
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-icons": "^1.7.0",
-        "@equinor/fusion-observable": "^9.2.7",
+        "@equinor/fusion-observable": "^9.3.0",
         "@types/react": "^19.3.3",
         "react": "^19.3.1",
       },
@@ -378,7 +378,7 @@
       "devDependencies": {
         "@equinor/eds-core-react": "^2.6.4",
         "@equinor/eds-tokens": "^2.3.2",
-        "@equinor/fusion-observable": "^9.2.7",
+        "@equinor/fusion-observable": "^9.3.0",
         "@types/react": "^19.3.3",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
@@ -483,7 +483,7 @@
         "@babel/preset-env": "^8.1.5",
         "@babel/preset-react": "^8.1.5",
         "@babel/preset-typescript": "^8.1.8",
-        "@equinor/fusion-observable": "^9.2.7",
+        "@equinor/fusion-observable": "^9.3.0",
         "@equinor/fusion-wc-avatar": "^4.0.0",
         "@equinor/fusion-wc-icon": "^2.4.4",
         "@faker-js/faker": "^10.6.0",
@@ -835,7 +835,7 @@
 
     "@equinor/fusion-framework-react-module": ["@equinor/fusion-framework-react-module@4.0.8", "", { "dependencies": { "@equinor/fusion-framework-module": "^6.2.1" }, "peerDependencies": { "@types/react": "^18.0.0 || ^19.0.0", "react": "^18.0.0 || ^19.0.0", "react-dom": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react", "react-dom"] }, "sha512-ArnggxJGchMiL9A5YpZlmK/AOBhypgyX5jLCOA+J3O2GqEYx/SuzQ2SSTi9iAZfm2oA5sKpYMyGhQB1C8uLl9w=="],
 
-    "@equinor/fusion-observable": ["@equinor/fusion-observable@9.2.7", "", { "dependencies": { "immer": "^11.0.0", "rxjs": "^7.8.1", "uuid": "^14.0.0" }, "peerDependencies": { "@types/react": "^18.0.0 || ^19.0.0", "react": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-axgeHq3/AamazrITP/xR8pYx5mUU7r3XHMOv+gMvbOyfLaMnzHMu1LVInCvxZLazsjxvoE+uadnxmeFmHHT77g=="],
+    "@equinor/fusion-observable": ["@equinor/fusion-observable@9.3.0", "", { "dependencies": { "immer": "^11.0.0", "rxjs": "^7.8.1", "uuid": "^14.0.0" }, "peerDependencies": { "@types/react": "^18.0.0 || ^19.0.0", "react": "^18.0.0 || ^19.0.0" }, "optionalPeers": ["@types/react"] }, "sha512-nzYUikkW4ErSUdAuwaRFgNM/DBVOEkeBLQddCpUh8IgEX2J1C2rn+gW+2vr5xfE7JMdDTjQaU8XtYBfgHN1PKw=="],
 
     "@equinor/fusion-react-ag-grid-person-cell": ["@equinor/fusion-react-ag-grid-person-cell@workspace:packages/ag-grid-person-cell"],
 
