@@ -22,16 +22,16 @@ const preview: Preview = {
         title: 'Colour scheme',
         icon: 'contrast',
         items: [
-          { value: 'system', title: 'System' },
           { value: 'light', title: 'Light' },
           { value: 'dark', title: 'Dark' },
+          { value: 'system', title: 'System' },
         ],
         dynamicTitle: true,
       },
     },
   },
   initialGlobals: {
-    colorScheme: 'system',
+    colorScheme: 'light',
   },
   parameters: {
     controls: {
@@ -52,7 +52,7 @@ const preview: Preview = {
  
   decorators: [
     (Story, context) => {
-      const colorScheme = (context.globals.colorScheme ?? 'system') as StorybookColorScheme;
+      const colorScheme = (context.globals.colorScheme ?? 'light') as StorybookColorScheme;
       // Applied during render so the first paint uses the selected scheme; the effect keeps
       // `system` in sync with OS changes.
       applyColorScheme(document.documentElement, colorScheme)();
