@@ -14,6 +14,7 @@ import { applyColorScheme, resolveColorScheme, type StorybookColorScheme } from 
 
 const require = createRequire(import.meta.url);
 const previewHead = readFileSync(new URL('./preview-head.html', import.meta.url), 'utf8');
+const previewSource = readFileSync(new URL('./preview.tsx', import.meta.url), 'utf8');
 // Same styles as the preview: the EDS tokens and the classic colour mapping (both injected by
 // ThemeProvider).
 const edsCss = readFileSync(require.resolve('@equinor/eds-tokens/css/variables'), 'utf8');
@@ -30,6 +31,11 @@ const classicPrimary = tokens.colors.interactive.primary__resting.rgba;
 test('preview head does not force a colour scheme', () => {
   const markup = previewHead.replace(/<!--[\s\S]*?-->/g, '');
   expect(markup).not.toMatch(/<html\b|data-color-scheme|color-scheme:|<script/);
+});
+
+test('preview defaults colour scheme to light so story pages match Storybook chrome', () => {
+  expect(previewSource).toMatch(/initialGlobals:\s*\{\s*colorScheme:\s*'light'/);
+  expect(previewSource).toMatch(/context\.globals\.colorScheme\s*\?\?\s*'light'/);
 });
 
 test.each([
@@ -114,12 +120,20 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
           `<div data-color-scheme="light" id="light-scrim" style="background-color: ${classicScrim}"></div>` +
           `<div data-color-scheme="light"><div id="nested" style="background-color: ${classicSurface}"></div></div>` +
           '<div id="surface" style="background-color: var(--eds-color-bg-neutral-surface)"></div>' +
+          '<div class="sbdocs-wrapper" style="background-color: #ffffff">' +
+          '<b id="docs-label">Dependencies</b>' +
+          '<div class="sbdocs-preview" style="background-color: #ffffff">' +
+          '<div class="docs-story" id="docs-story">Story</div>' +
+          '</div></div>' +
           '</fwc-theme></body></html>',
       );
       const background = (selector: string) =>
         page.$eval(selector, (el) => getComputedStyle(el).backgroundColor);
+      const color = (selector: string) =>
+        page.$eval(selector, (el) => getComputedStyle(el).color);
       return {
         body: await background('body'),
+        bodyColor: await color('body'),
         canvas: await background('#canvas'),
         nativeScheme: await page.$eval('body', (el) => getComputedStyle(el).colorScheme),
         mapped: await background('#mapped'),
@@ -127,6 +141,9 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
         lightScrim: await background('#light-scrim'),
         nested: await background('#nested'),
         surface: await background('#surface'),
+        docsLabelColor: await color('#docs-label'),
+        docsStoryBg: await background('#docs-story'),
+        docsStoryColor: await color('#docs-story'),
       };
     } finally {
       await page.close();
@@ -153,6 +170,13 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
     expect(dark.body).toBe(dark.canvas);
     expect(dark.body).not.toBe(dark.surface);
     expect(light.body).not.toBe(dark.body);
+    // Docs prose stays dark on its light wrapper while embedded story canvases follow the scheme.
+    expect(dark.docsLabelColor).toBe(light.docsLabelColor);
+    expect(dark.docsLabelColor).not.toBe(dark.bodyColor);
+    expect(light.docsStoryBg).toBe(light.canvas);
+    expect(light.docsStoryColor).toBe(light.bodyColor);
+    expect(dark.docsStoryBg).toBe(dark.canvas);
+    expect(dark.docsStoryColor).toBe(dark.bodyColor);
     expect(await render(scheme, prefers)).toEqual(result === 'light' ? light : dark);
   });
 
