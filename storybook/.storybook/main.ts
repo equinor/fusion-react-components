@@ -13,7 +13,7 @@ const repoRoot = resolve(__dirname, '../..');
 
 const config: StorybookConfig = {
   stories: ['../src/**/*.mdx', '../src/stories/**/*.stories.@(js|jsx|tsx|ts)'],
-  framework: '@storybook/react-vite',
+  framework: getAbsolutePath('@storybook/react-vite'),
   async viteFinal(config, _options) {
     return mergeConfig(config, {
       resolve: {
@@ -43,12 +43,11 @@ const config: StorybookConfig = {
 
   typescript: {
     check: false,
-    reactDocgen: 'react-docgen',
   },
 
   addons: [
     {
-      name: '@storybook/addon-docs',
+      name: getAbsolutePath('@storybook/addon-docs'),
       options: {
         mdxPluginOptions: {
           mdxCompileOptions: {
@@ -60,6 +59,15 @@ const config: StorybookConfig = {
   ],
 
   docs: {},
+  storySorts: [{ order: ['Docs', 'documentation', '*'] }],
 };
 
 export default config;
+
+/**
+ * This function is used to resolve the absolute path of a package.
+ * It is needed in projects that are set up within a monorepo.
+ */
+function getAbsolutePath<T extends string>(value: T): T {
+  return dirname(fileURLToPath(import.meta.resolve(`${value}/package.json`))) as T;
+}

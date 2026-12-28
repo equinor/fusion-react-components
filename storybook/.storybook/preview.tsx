@@ -40,11 +40,6 @@ const preview: Preview = {
         date: /Date$/,
       },
     },
-    options: {
-      storySort: {
-        order: ['Docs', 'documentation', '*'], 
-      },
-    },
     docs: {
       codePanel: true,
     },
