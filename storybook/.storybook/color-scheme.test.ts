@@ -166,16 +166,16 @@ describe('EDS colours and classic components follow the toolbar colour scheme', 
     expect(light.scrim).toBe(light.lightScrim);
     expect(dark.lightScrim).toBe(light.lightScrim);
     expect(dark.scrim).toMatch(/\/ 0\.6\)$/);
-    expect(light.body).toBe(light.canvas);
-    expect(dark.body).toBe(dark.canvas);
-    expect(dark.body).not.toBe(dark.surface);
+    expect(light.body).toBe(light.surface);
+    expect(dark.body).toBe(dark.surface);
+    expect(dark.body).not.toBe(dark.canvas);
     expect(light.body).not.toBe(dark.body);
     // Docs prose stays dark on its light wrapper while embedded story canvases follow the scheme.
     expect(dark.docsLabelColor).toBe(light.docsLabelColor);
     expect(dark.docsLabelColor).not.toBe(dark.bodyColor);
-    expect(light.docsStoryBg).toBe(light.canvas);
+    expect(light.docsStoryBg).toBe(light.surface);
     expect(light.docsStoryColor).toBe(light.bodyColor);
-    expect(dark.docsStoryBg).toBe(dark.canvas);
+    expect(dark.docsStoryBg).toBe(dark.surface);
     expect(dark.docsStoryColor).toBe(dark.bodyColor);
     expect(await render(scheme, prefers)).toEqual(result === 'light' ? light : dark);
   });

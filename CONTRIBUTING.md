@@ -52,7 +52,7 @@ The decorator in `storybook/.storybook/preview.tsx` always sets an explicit `lig
 For System it resolves `prefers-color-scheme` with `matchMedia` and updates the attribute when
 the OS setting changes, as the portal does.
 `ThemeProvider` inherits it, and content portaled to `body` follows it too. The body and embedded
-Docs story canvases (`.docs-story`) use the EDS neutral canvas background and text colours from
+Docs story canvases (`.docs-story`) use the EDS neutral surface background and text colours from
 `preview-head.html`, while the surrounding light Storybook Docs wrapper keeps dark prose text.
 Follow the EDS
 [colour scheme detection](https://eds.equinor.com/docs/foundation/colour/getting_started#colour-scheme-detection)
