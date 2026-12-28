@@ -28,7 +28,7 @@ export const basic: Story = {
       description: 'The display mode of the viewer. list or table.',
       type: { name: 'string' },
     },
-    displayToggle: { control: 'boolean', description: 'Whether to show the display mode toggle button.', type: { name: 'boolean' }, defaultValue: true },
+    displayToggle: { control: 'boolean', description: 'Whether to show the display mode toggle button.', type: { name: 'boolean' } },
     tableColumns: {
       control: 'object',
       description: 'The columns to show in table view. Should be an array of strings with the available properties: \'avatar\', \'name\', \'azureId\', \'type\', \'email\', \'mobilePhone\', \'jobTitle\', \'department\', \'manager\', \'remove\'.',

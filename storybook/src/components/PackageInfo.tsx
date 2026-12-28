@@ -1,7 +1,7 @@
 import React from 'react';
 import { Source, Title, Subtitle } from '@storybook/addon-docs/blocks';
 
-import { styled } from 'storybook/theming';
+import { styled } from 'storybook/theming/emotion';
 
 type Package = {
   name: string;

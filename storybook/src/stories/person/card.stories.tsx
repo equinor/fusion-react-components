@@ -35,7 +35,6 @@ export const basic: Story = {
       options: ['small', 'medium', 'large'],
       description: 'The size of the card. small, medium or large.',
       type: { name: 'string' },
-      defaultValue: 'medium',
     },
     azureId: { control: 'text', description: '@deprecated: Use resolveId instead. The azureId of the person to resolve', type: { name: 'string' } },
     upn: { control: 'text', description: '@deprecated: Use resolveId instead. The UPN of the person to resolve', type: { name: 'string' } },

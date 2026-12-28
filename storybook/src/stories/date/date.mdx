@@ -10,8 +10,8 @@ import changelogWebComponent from '@equinor/fusion-wc-date/CHANGELOG.md?raw';
 
 import {ChangeLog, PackageInfo} from '../../components';
 
-import { date_range } from './daterange.stories';
-import { date_time } from './datetime.stories';
+import * as dateRangeStories from './daterange.stories';
+import * as dateTimeStories from './datetime.stories';
 
 <Meta title="data/Date"/>
 
@@ -20,14 +20,14 @@ import { date_time } from './datetime.stories';
 <Markdown>{readme}</Markdown>
 
 ## DateTime
-<ArgTypes of={ date_time } />
+<ArgTypes of={ dateTimeStories.date_time } />
 
-<Canvas of={ date_time } />
+<Canvas of={ dateTimeStories.date_time } meta={ dateTimeStories } />
 
 ## DateRange
-<ArgTypes of={ date_range } />
+<ArgTypes of={ dateRangeStories.date_range } />
 
-<Canvas of={ date_range } />
+<Canvas of={ dateRangeStories.date_range } meta={ dateRangeStories } />
 
 <ChangeLog
   changelogs={{

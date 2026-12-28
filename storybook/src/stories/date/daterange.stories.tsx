@@ -3,7 +3,7 @@ import { Meta, StoryObj } from '@storybook/react-vite';
 import { DateRange } from '@equinor/fusion-react-date/src/DateRange';
 
 const meta: Meta<typeof DateRange> = {
-  title: 'data/Date',
+  title: 'data/Date/DateRange',
   component: DateRange,
 };
 

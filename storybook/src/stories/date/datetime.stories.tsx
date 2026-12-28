@@ -3,7 +3,7 @@ import { Meta, StoryObj } from '@storybook/react-vite';
 import { DateTime } from '@equinor/fusion-react-date/src/DateTime';
 
 const meta: Meta<typeof DateTime> = {
-  title: 'data/Date',
+  title: 'data/Date/DateTime',
   component: DateTime,
 };
 
