@@ -4,6 +4,8 @@ import {
   type JSXElementConstructor,
   type ReactElement,
   useCallback,
+  useEffect,
+  useState,
 } from 'react';
 
 import { Button, Icon, Tooltip } from '@equinor/eds-core-react';
@@ -72,6 +74,17 @@ const Top = (props: {
   onClose: () => void;
 }): ReactElement => {
   const { components, enableFullscreen, handleFullscreenClick, onClose } = props;
+  const [isFullscreen, setIsFullscreen] = useState(false);
+
+  useEffect(() => {
+    const handleFullscreenChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
+    handleFullscreenChange();
+    document.addEventListener('fullscreenchange', handleFullscreenChange);
+    return () => document.removeEventListener('fullscreenchange', handleFullscreenChange);
+  }, []);
+
+  const fullscreenLabel = isFullscreen ? 'Exit full screen' : 'Full screen';
+
   if (components.title || components.subTitle) {
     return (
       <StyledHeader>
@@ -85,14 +98,18 @@ const Top = (props: {
         <StyledFlexBox>
           {components.actions}
           {enableFullscreen && (
-            <Tooltip title="Full screen" enterDelay={500}>
-              <Button variant="ghost_icon" onClick={handleFullscreenClick}>
+            <Tooltip title={fullscreenLabel} enterDelay={500}>
+              <Button
+                variant="ghost_icon"
+                aria-label={fullscreenLabel}
+                onClick={handleFullscreenClick}
+              >
                 <FullscreenIcon />
               </Button>
             </Tooltip>
           )}
           <Tooltip title="Close" enterDelay={500}>
-            <Button variant="ghost_icon" onClick={onClose}>
+            <Button variant="ghost_icon" aria-label="Close" onClick={onClose}>
               <Icon name="close" />
             </Button>
           </Tooltip>
@@ -105,14 +122,14 @@ const Top = (props: {
     <StyledHeaderNoTitle>
       {components.actions}
       {enableFullscreen && (
-        <Tooltip title="Full screen" enterDelay={500}>
-          <Button variant="ghost_icon" onClick={handleFullscreenClick}>
+        <Tooltip title={fullscreenLabel} enterDelay={500}>
+          <Button variant="ghost_icon" aria-label={fullscreenLabel} onClick={handleFullscreenClick}>
             <FullscreenIcon />
           </Button>
         </Tooltip>
       )}
       <Tooltip title="Close" enterDelay={500}>
-        <Button variant="ghost_icon" onClick={onClose}>
+        <Button variant="ghost_icon" aria-label="Close" onClick={onClose}>
           <Icon name="close" />
         </Button>
       </Tooltip>
